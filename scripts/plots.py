@@ -8,8 +8,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent
-RESULTS = ROOT / "results.xlsx"
+ROOT = Path(__file__).resolve().parent.parent
+RESULTS = ROOT / "outputs" / "results.xlsx"
 
 INK, MUTE, LINE, GRID, GREY = "#1F2A37", "#5B6673", "#334052", "#E4E8EC", "#C6CCD3"
 EXCLUSIVE = "#D1495B"
@@ -476,7 +476,7 @@ def lipid_chemistry():
 
     ICON = {}
     for g in COL:
-        b = (ROOT / "art" / f"group_{g}.png").read_bytes()
+        b = (ROOT / "assets" / f"group_{g}.png").read_bytes()
         ICON[g] = (base64.b64encode(b).decode(), int.from_bytes(b[16:20], "big"), int.from_bytes(b[20:24], "big"))
 
     def icon(g, cx, cy, box):
@@ -851,7 +851,7 @@ def evolution():
 
     ICON = {}
     for g in COL:
-        b_ = (ROOT / "art" / f"group_{g}.png").read_bytes()
+        b_ = (ROOT / "assets" / f"group_{g}.png").read_bytes()
         ICON[g] = (
             base64.b64encode(b_).decode(),
             int.from_bytes(b_[16:20], "big"),
@@ -1136,7 +1136,7 @@ def shared_patterns():
 
     ICON = {}
     for g in COL:
-        b_ = (ROOT / "art" / f"group_{g}.png").read_bytes()
+        b_ = (ROOT / "assets" / f"group_{g}.png").read_bytes()
         ICON[g] = (
             base64.b64encode(b_).decode(),
             int.from_bytes(b_[16:20], "big"),
@@ -1405,7 +1405,7 @@ def public_recurrence():
     NAME = {}
     ICON = {}
     for g in COL:
-        b_ = (ROOT / "art" / f"group_{g}.png").read_bytes()
+        b_ = (ROOT / "assets" / f"group_{g}.png").read_bytes()
         ICON[g] = (
             base64.b64encode(b_).decode(),
             int.from_bytes(b_[16:20], "big"),
@@ -1693,7 +1693,7 @@ FIG1_VIALS = [
 def embed_png(C, name, x, y, w, h):
     import base64
 
-    b = base64.b64encode((ROOT / "art" / name).read_bytes()).decode()
+    b = base64.b64encode((ROOT / "assets" / name).read_bytes()).decode()
     C.add(
         f'<image x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" preserveAspectRatio="none" '
         f'href="data:image/png;base64,{b}"></image>'
@@ -1804,7 +1804,7 @@ def reference_atlas():
     W, H = 1800, 1294
     A_W = 720
     C = Canvas(W, H)
-    aw, ah = Image.open(ROOT / "art" / "fig1_tree_icons.png").size
+    aw, ah = Image.open(ROOT / "assets" / "fig1_tree_icons.png").size
     embed_png(C, "fig1_tree_icons.png", 0, (H - A_W * ah / aw) / 2, A_W, A_W * ah / aw)
 
     ROW, PAD, GAP = 0.95, 0.35, 0.38
@@ -3876,9 +3876,9 @@ def write_png(svg, path, width, height, scale=2):
 
 def main():
     ap = argparse.ArgumentParser(description="Draw figures", formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out", type=Path, default=ROOT / "figures")
+    ap.add_argument("--out", type=Path, default=ROOT / "outputs" / "figures")
     args = ap.parse_args()
-    args.out.mkdir(exist_ok=True)
+    args.out.mkdir(parents=True, exist_ok=True)
     for name, draw in FIGURES.items():
         svg, w, h = draw()
         (args.out / f"{name}.svg").write_text(svg, encoding="utf-8")

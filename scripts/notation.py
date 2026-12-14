@@ -1,5 +1,6 @@
 """Generate Table S16 from the manuscript's notation and operational definitions."""
 
+from pathlib import Path
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from textwrap import wrap
@@ -79,4 +80,6 @@ if __name__ == "__main__":
     s.page_setup.fitToWidth = 1
     s.page_setup.fitToHeight = 0
     s.print_title_rows = "1:2"
-    w.save("Table_S16_notation.xlsx")
+    out = Path(__file__).resolve().parent.parent / "outputs"
+    out.mkdir(parents=True, exist_ok=True)
+    w.save(out / "Table_S16_notation.xlsx")

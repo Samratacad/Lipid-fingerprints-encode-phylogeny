@@ -2198,7 +2198,8 @@ SECTIONS = [
     run_supplement_joint,
 ]
 
-EXPECTED = Path(__file__).resolve().parent / "expected_numbers.csv"
+ROOT = Path(__file__).resolve().parent.parent
+EXPECTED = ROOT / "config" / "expected_numbers.csv"
 
 
 def write_table_s5_chemistry(path):
@@ -2754,7 +2755,7 @@ def write_supplementary_tables(R, path):
     from openpyxl.styles import Font
 
     im = (
-        pd.read_csv(Path(__file__).with_name("item_map.csv"), dtype=str, keep_default_na=False)
+        pd.read_csv(ROOT / "config" / "item_map.csv", dtype=str, keep_default_na=False)
         .set_index("item_id")
         .number
     )
@@ -2809,8 +2810,10 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Reproduce lipid atlas analyses")
     ap.add_argument("--check", action="store_true", help="fail if any number differs from expected_numbers.csv")
 
-    ap.add_argument("--out", default="results.xlsx")
+    ap.add_argument("--out", default=str(ROOT / "outputs" / "results.xlsx"))
     args = ap.parse_args()
+    out_path = Path(args.out)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
 
     bad_data = ms2.verify_data()
     if bad_data:

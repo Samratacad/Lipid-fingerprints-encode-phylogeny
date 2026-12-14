@@ -9,11 +9,13 @@ import openpyxl
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
+SCRIPTS = ROOT / "scripts"
+OUT = ROOT / "outputs"
 
 
 def verify():
     def book(filename):
-        return openpyxl.load_workbook(ROOT / filename, read_only=True, data_only=True)
+        return openpyxl.load_workbook(OUT / filename, read_only=True, data_only=True)
 
     main = book("supplementary_tables.xlsx")
     expected = ["README"] + [f"Table S{i}" for i in range(1, 16) if i != 5] + ["Data file S1"]
@@ -28,7 +30,7 @@ def verify():
         ("NEG", 29026, 22811, 27214, 15462),
     ]
     for name in [f"Fig{i}" for i in range(1, 9)] + [f"FigS{i}" for i in range(1, 11)]:
-        path = ROOT / "figures" / name
+        path = OUT / "figures" / name
         xml = ET.parse(path.with_suffix(".svg"))
         for e in xml.iter():
             assert not e.tag.endswith("script")
@@ -44,6 +46,11 @@ if __name__ == "__main__":
     if not __debug__:
         sys.exit("Run without Python optimisation so that assertions are enabled.")
     env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", MKL_NUM_THREADS="1")
-    for args in (["analysis.py", "--check"], ["inventory.py"], ["notation.py"], ["plots.py"]):
+    for args in (
+        [str(SCRIPTS / "analysis.py"), "--check"],
+        [str(SCRIPTS / "inventory.py")],
+        [str(SCRIPTS / "notation.py")],
+        [str(SCRIPTS / "plots.py")],
+    ):
         subprocess.run([sys.executable, *args], cwd=ROOT, env=env, check=True)
     verify()

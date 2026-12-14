@@ -1,8 +1,12 @@
 """Reconstruct Table 1 and the two inventories in Supplementary Note 1."""
 
+from pathlib import Path
 import pandas as pd
 import analysis as a
 import ms2
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "outputs"
 
 
 def build():
@@ -45,8 +49,8 @@ def build():
         ],
     )
     print(t.to_string(index=False), flush=True)
-    stats = pd.read_excel("results.xlsx", sheet_name="numbers").set_index(["item_id", "key"]).value
-    held = pd.read_excel("results.xlsx", sheet_name="rec7-holdouts").set_index("withheld")
+    stats = pd.read_excel(OUT / "results.xlsx", sheet_name="numbers").set_index(["item_id", "key"]).value
+    held = pd.read_excel(OUT / "results.xlsx", sheet_name="rec7-holdouts").set_index("withheld")
     inventory = [["Complete collection", len(s)], ["Samples meeting phylum inclusion criteria", len(subset)]]
     features = []
     for mode in ms2.MODES:
@@ -79,7 +83,8 @@ def build():
             ["Membrane lipids in both modes combined", stats.loc["rec7-lipids", "lipids kept"]],
         ]
     )
-    with pd.ExcelWriter("inventory.xlsx", engine="openpyxl") as w:
+    OUT.mkdir(parents=True, exist_ok=True)
+    with pd.ExcelWriter(OUT / "inventory.xlsx", engine="openpyxl") as w:
         t.to_excel(w, sheet_name="Table 1", index=False)
         pd.DataFrame(inventory, columns=["Population or set", "Count"]).to_excel(
             w, sheet_name="Reference populations", index=False
