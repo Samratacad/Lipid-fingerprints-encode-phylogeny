@@ -1,4 +1,4 @@
-"""Shared definitions of step 13 (DECISIONS.md)."""
+"""Shared definitions of step 13."""
 from collections import defaultdict
 import numpy as np
 import pandas as pd

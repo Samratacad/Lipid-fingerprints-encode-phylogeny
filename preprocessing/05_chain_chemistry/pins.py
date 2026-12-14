@@ -1,4 +1,4 @@
-"""Size and sha256 of every input of step 13 (DECISIONS.md). Usage: pins.py OUT.tsv"""
+"""Size and sha256 of every input of step 13. Usage: pins.py OUT.tsv"""
 import csv, glob, hashlib, os, sys
 from multiprocessing import Pool
 W = '<WORK_DIR>/'; S = '<SCRATCH_DIR>/'; N = W + 'sla_reprocess/t3neg/'; P = W + 'sla_reprocess/t3/'

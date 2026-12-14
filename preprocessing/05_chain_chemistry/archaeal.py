@@ -1,4 +1,4 @@
-"""Archaeol and hydroxyarchaeol rows per phylum from the per-injection ArchLips levels of T12 (DECISIONS.md R14).
+"""Archaeol and hydroxyarchaeol rows per phylum from the per-injection ArchLips levels of T12.
 Usage: archaeal.py OUT COMMIT   (map_rows.py of T12 beside this file)"""
 import csv, json, os, sys
 from collections import Counter, defaultdict

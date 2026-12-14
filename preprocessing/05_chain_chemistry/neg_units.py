@@ -1,4 +1,4 @@
-"""Negative mode: signal totals per unit, lyso chains per unit, names of membrane rows (DECISIONS.md R1, R2, R6).
+"""Negative mode: signal totals per unit, lyso chains per unit, names of membrane rows.
   unit_totals.csv  unit, phylum, batch, all per-mg signal, rows present, and per-mg signal per class
   row_phylum.csv   membrane, lyso and CL rows: units with the row and summed per-mg per phylum
   lyso_units.csv   lyso rows: per-mg and chain weights (anion intensity) per unit

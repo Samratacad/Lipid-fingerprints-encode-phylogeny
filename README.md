@@ -42,7 +42,8 @@ Lipid-fingerprints-encode-phylogeny/
 │   ├── 04_phylogeny/                # Includes ssu_tree.nwk (148-tip SSU tree)
 │   ├── 05_chain_chemistry/
 │   ├── 06_public_validation/
-│   └── 07_climgrass/
+│   ├── 07_climgrass/
+│   └── 08_soil_community_and_recognition/
 │
 ├── assets/                          # Organism-group icons used in figure panels (7 PNGs)
 │

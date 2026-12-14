@@ -1,4 +1,4 @@
-"""Chain profiles, group-typical chains, shared features, bacterial-type share per culture (DECISIONS.md R4-R9, R11). Usage: profiles.py OUT COMMIT"""
+"""Chain profiles, group-typical chains, shared features, bacterial-type share per culture. Usage: profiles.py OUT COMMIT"""
 import itertools, json, sys
 import numpy as np
 import pandas as pd

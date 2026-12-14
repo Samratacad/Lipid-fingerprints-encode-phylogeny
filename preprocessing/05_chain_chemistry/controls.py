@@ -1,4 +1,4 @@
-"""Gate, coverage and controls of step 13 (DECISIONS.md R1-R6, R10-R12, R15). Usage: controls.py OUT COMMIT ATLAS_NEG.csv"""
+"""Gate, coverage and controls of step 13. Usage: controls.py OUT COMMIT ATLAS_NEG.csv"""
 import json, re, sys
 from collections import Counter, defaultdict
 import numpy as np

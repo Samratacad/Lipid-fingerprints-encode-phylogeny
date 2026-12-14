@@ -1,4 +1,4 @@
-"""Positive mode: sphingoid bases of Cer, HexCer and SM rows on per-injection MS/MS of the corrected mzML (DECISIONS.md R13).
+"""Positive mode: sphingoid bases of Cer, HexCer and SM rows on per-injection MS/MS of the corrected mzML.
 Usage: sphingoid.py OUT COMMIT"""
 import bisect, csv, glob, json, os, sys
 from collections import Counter, defaultdict
