@@ -67,3 +67,7 @@
 !/data/recognition/nist_srm1950_by_class.csv
 !/data/recognition/nist_srm1950_class_sums.csv
 !/data/recognition/responses.csv
+!/preprocessing/
+!/preprocessing/**
+!**/__pycache__/
+**/__pycache__/

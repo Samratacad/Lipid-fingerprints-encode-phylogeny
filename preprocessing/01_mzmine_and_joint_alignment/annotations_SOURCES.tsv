@@ -1,0 +1,3 @@
+file	source_on_LiSC	bytes	sha256	rows
+annotations/annotations_pos.csv	<WORK_DIR>/sla_reprocess/t3/annot/merged/annotations_pos.csv	19475993	1f9583b9a20dd8dd1166ca1cac4351173bf68441c9e8a73db34d6222cf4e35ed	405628
+annotations/annotations_neg.csv	<WORK_DIR>/sla_reprocess/t3neg/annot/merged/annotations_neg.csv	10618796	e8817aec97a7b1037b03fedd0f30aeb5e0bbeade23340ee3affaf0576aa5284a	238938

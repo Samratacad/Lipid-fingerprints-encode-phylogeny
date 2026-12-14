@@ -1,0 +1,10 @@
+file	bytes	sha256
+t3neg/step3r/step3r_presence_long.csv	196709262	faafc4b48bd43198d46679dfe842e0a984be9676ac2d58be4397cfe9e70be7a2
+t3neg/step3r/step3r_rows.csv	23535138	65004c25c8ee78b031e45e75d80ee245a1156978d139011eba538650e5508dc6
+t3neg/step3r/tiers.csv	4010325	77969f0d3d9108cccf2f0bf1893c34d11a214c3c36b3c6eef887c3f971512f7d
+calls	2382041	injections 270; calls with a conflicting batch or group: 0
+round trip	2382041	calls that differ: 0; largest relative deviation of height_norm or area_norm: 3.55e-04
+joint_export/joint_NEG_calls.csv.gz	31164780	562b42274b2ef942a5535cf982d710b237d1301edd57d0354bcccbcf5ebee027
+joint_export/joint_NEG_injections.csv	9561	7a4e7ff87883c44bb322dbd68f6b4202acbd91574d70e5ef2ad24e00f09ed560
+joint_export/joint_NEG_rows.csv.gz	4504668	0c10b704ba5a565ce9298250c41e6d89b6cb1e0d4e40a2abcaa6a6dd5d042d9e
+joint_export/joint_NEG_tiers.csv.gz	676497	6b52d6b0df470a1e47ffce72bd7becef3c5a3721c94465384e7db457b38f225d

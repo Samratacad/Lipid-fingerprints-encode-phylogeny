@@ -35,6 +35,15 @@ Lipid-fingerprints-encode-phylogeny/
 │   ├── recognition/                 # Matched culture/soil matrices, calibration, conflicts, NIST SRM 1950
 │   └── climgrass/                   # ClimGrass soil inputs, biomass estimates, PLFA markers, TG networks
 │
+├── preprocessing/                   # Upstream scripts & parameters (raw spectra -> data/; see preprocessing/README.md)
+│   ├── 01_mzmine_and_joint_alignment/
+│   ├── 02_taxonomy_and_atlas/
+│   ├── 03_annotation/
+│   ├── 04_phylogeny/                # Includes ssu_tree.nwk (148-tip SSU tree)
+│   ├── 05_chain_chemistry/
+│   ├── 06_public_validation/
+│   └── 07_climgrass/
+│
 ├── assets/                          # Organism-group icons used in figure panels (7 PNGs)
 │
 └── outputs/                         # Generated at runtime (gitignored)
@@ -140,7 +149,7 @@ Use `config/item_map.csv` to map any internal `item_id` in `outputs/results.xlsx
 
 ## Input Data Guide
 
-Raw mass spectrometry spectra are archived under MassIVE accession **MSV000102115**, and batch-level GNPS2 task identifiers are listed in `data/gnps.csv`. This workflow starts from the processed feature tables and matrices supplied in `data/`. Reprocessing raw spectra, rebuilding the SSU phylogenetic tree, searching the public spectrum index, and rerunning upstream models require additional external software and source data.
+Raw mass spectrometry spectra are archived under MassIVE accession **MSV000102115**, and batch-level GNPS2 task identifiers are listed in `data/gnps.csv`. This workflow starts from the processed feature tables and matrices supplied in `data/`. Upstream scripts, MZmine `.mzbatch` parameter files, and the SSU phylogenetic tree (`ssu_tree.nwk`) used to build `data/` are archived in [`preprocessing/`](preprocessing/README.md) for auditability.
 
 | Path | Contents | Used For |
 | --- | --- | --- |
