@@ -1,0 +1,71 @@
+item_id,number
+ref-unit-counts,Fig 1b
+ref-trace-peaks,Fig 1b-c
+share-heatmap-pos,Fig 2a; Fig S1b; Table S2a
+share-exclusivity-by-filter,Fig 2c
+share-biomarker-tiers-pos,Fig 2b
+chem3-lipid-groups,Fig 3a
+chem3-families,Results
+chem3-archaeal-rows,Table S5k
+chem3-chain-profiles,Fig 3b; Table S5b
+chem3-bacterial-type-units,Fig 3b-c
+chem3-bacterial-type-split,Fig 3c; Table S5g
+chem3-shared-examples,Fig 3d; Table S5h
+chem3-coverage,Table S5a
+chem3-chain-indices,Table S5c
+chem3-class-chains,Table S5d
+chem3-lyso-units,Table S5e
+chem3-typical-chains,text
+chem3-typical-tests,Table S5f
+chem3-sphingoid-rows,Table S5i-j
+evo4-braycurtis-pos,Fig 4a
+evo4-pairs,Fig 4b-c
+evo4-mantel,Fig 4b; caption
+fp5-shared-heatmap,Fig 5a
+fp5-n50,Fig 5b
+fp5-removal,Fig 5c; Table S6a
+fp5-removal-random,Fig 5c; Table S6b
+fp5-subsampling,Fig 5d
+chem-diagnostic-ion-rules,Table S11
+pub6-reach,Fig S7a; Table S8a
+pub6-own-type,Fig S7b; Table S8b
+pub6-class,Fig S7c; Table S8c
+rec7-holdouts,Fig 6a; Table S7a
+rec7-additions,Fig 6b-c; Table S9a
+rec7-additions-by-phylum,Fig 6b-c; Table S9b
+rec7-lipids,Fig 6
+cg-tiers,Fig 7a; Table S12a
+cg-pools,Fig 7b; Table S12b
+cg-features,Fig S8
+cg-pool-regions,Fig S8
+cg-pool-tests,Fig 7b; Table S12c
+cg-class-tests,Fig 7c; Table S13a
+cg-class-per-soil,Fig 7d; Table S13b
+cg-community-per-plot,"Fig 8b,d; Table S14a"
+cg-community-tests,Fig 8d; Table S14b
+cg-community-robustness,Fig S10b; Table S14c
+cg-plfa-markers,Fig 8c; Table S14e
+cg-tg-family-per-plot,Fig 8d
+cg-tg-family-tests,Fig 8d; Fig S9b; Table S15a
+cg-network-numbers,Fig 8a; Fig S9
+cg-tg-network-nodes,Fig S9a
+cg-tg-network-edges,Fig S9a
+cg-tg-network-layout,Fig S9a
+cg-tg-network-layout-edges,Fig S9a
+cg-core-families,Fig S9c; Table S15b
+cg-soil-atlas-families,Fig 8a; Fig S9d; Table S15c
+cg-estimator-benchmark,Fig S10a; Table S14d
+sup-sharing-neg,Fig S1a; Table S2b
+sup-clades,Fig S1c; Table S3
+sup-annotation-tiers,Fig S2; Table S4
+sup-ordination,Fig S4a-b
+sup-within-batch-mantel,Fig S4c
+rec7-holdout-assignments,Fig S6; Table S7b
+ref-unit-inventory,Table S1
+rec7-response-factors,Table S10a
+rec7-nist-check,Table S10b
+data-atlas,Data file S1
+sup-class-composition,Fig S3
+sup-braycurtis-neg,Fig S5b
+sup-upgma-neg,Fig S5a
+cg-pool-tests-sensitivity,Methods (soil application)

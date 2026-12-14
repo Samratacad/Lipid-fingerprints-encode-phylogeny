@@ -1,0 +1,441 @@
+item_id,key,value
+ref-unit-counts,"analysis units, positive mode",161
+ref-unit-counts,"analysis units, negative mode",178
+ref-unit-counts,"units in per-mg analyses, positive mode",140
+ref-trace-peaks,"peaks per representative unit, min",513
+ref-trace-peaks,"peaks per representative unit, max",6592
+share-heatmap-pos,quality set features,35050
+share-heatmap-pos,median_pct_of_smaller,41.6
+share-heatmap-pos,median_pct_of_union,16.0
+share-heatmap-pos,max_pair_pct,84.6
+share-heatmap-pos,min_pair_pct,8.1
+share-heatmap-pos,Thermoproteota_in_Streptophyta_pct,39.2
+share-exclusivity-by-filter,n_features,12442
+share-exclusivity-by-filter,n_phyla,10
+share-exclusivity-by-filter,median_signal_share_pct,90.0
+share-exclusivity-by-filter,n_exclusive,613
+share-exclusivity-by-filter,n_exclusive_neighbourhood,238
+share-exclusivity-by-filter,exclusive_Methanobacteriota,313
+share-biomarker-tiers-pos,total,15464
+share-biomarker-tiers-pos,Streptophyta_share_pct,13.4
+share-biomarker-tiers-pos,Ascomycota,374
+share-biomarker-tiers-pos,annotated_class_pct,21.6
+pub6-reach,enriched features searched,20664
+pub6-reach,in any public file (%),40.9
+pub6-reach,in environmental samples (%),5.7
+pub6-reach,in bulk soil or soil DOM (%),2.6
+pub6-reach,Animalia: any public (%),26
+pub6-reach,Animalia: environmental (%),2
+pub6-reach,Archaea: any public (%),38
+pub6-reach,Archaea: environmental (%),12
+pub6-reach,Bacteria: any public (%),40
+pub6-reach,Bacteria: environmental (%),5
+pub6-reach,Fungi: any public (%),47
+pub6-reach,Fungi: environmental (%),6
+pub6-reach,Protists: any public (%),44
+pub6-reach,Protists: environmental (%),7
+pub6-reach,Viridiplantae: any public (%),37
+pub6-reach,Viridiplantae: environmental (%),4
+pub6-own-type,Viridiplantae features in plant samples (%),72.5
+pub6-own-type,Bacteria features in bacterial samples (%),56.9
+pub6-own-type,Fungi features in fungal samples (%),50.9
+pub6-own-type,Animalia features in animal/clinical samples (%),88.7
+pub6-class,intact membrane classes found in bulk soil or soil DOM,0
+pub6-class,Lyso-PL in bulk soil (%),3
+pub6-class,Lyso-PL in soil DOM (%),5
+chem3-lipid-groups,"annotated enriched features, both modes",6605
+chem3-families,galactolipids in Streptophyta,120
+chem3-families,SQDG in Streptophyta,40
+chem3-families,OAHFA in Ascomycota and Streptophyta,21
+chem3-archaeal-rows,archaeols confirmed by diagnostic ions,21
+chem3-coverage,"membrane signal with a chain pair, min %",31
+chem3-coverage,"membrane signal with a chain pair, max %",79
+chem3-chain-indices,"odd-numbered chains, Bacteria %",59
+chem3-chain-indices,"odd-numbered chains, other groups max %",7
+chem3-chain-indices,"chains with >= 3 double bonds, Viridiplantae %",38
+chem3-chain-indices,"chains with >= 3 double bonds, Animalia %",24
+chem3-chain-indices,"chains with >= 3 double bonds, Fungi %",6
+chem3-chain-indices,Bacillota top chain %,60
+chem3-chain-indices,Actinomycetota top chain %,46
+chem3-chain-indices,Basidiomycota top chain %,64
+chem3-chain-indices,Ascomycota top chain %,40
+chem3-chain-indices,Streptophyta top chain %,29
+chem3-chain-indices,Evosea top chain %,48
+chem3-bacterial-type-split,"E. coli and Klebsiella, bacterial-type %",73
+chem3-bacterial-type-split,"Bacillota, bacterial-type %",91
+chem3-bacterial-type-split,"Actinomycetota, bacterial-type %",85
+chem3-bacterial-type-split,"Heterolobosea, bacterial-type %",60
+chem3-bacterial-type-split,"Evosea, bacterial-type %",19
+chem3-bacterial-type-split,"Nematoda, bacterial-type %",19
+chem3-shared-examples,membrane features compared between groups,557
+chem3-shared-examples,with a different main chain pair,285
+chem3-shared-examples,Gold names matching the MS/MS pair %,71
+evo4-mantel,Positive mantel_r,0.749
+evo4-mantel,Positive p,0.0001
+evo4-mantel,Positive partial_mantel_r,0.747
+evo4-mantel,Positive partial_p,0.0001
+evo4-mantel,Positive cophenetic_r,0.942
+evo4-mantel,Negative mantel_r,0.596
+evo4-mantel,Negative p,0.0001
+evo4-mantel,Negative partial_mantel_r,0.589
+evo4-mantel,Negative partial_p,0.0001
+evo4-mantel,Negative cophenetic_r,0.954
+evo4-pairs,"similarity, same organism group, mean",0.18
+evo4-pairs,"similarity, different groups, mean",0.06
+evo4-pairs,most similar pair of different groups,Arthropoda–Discosea
+evo4-pairs,"Positive: Pearson r, pairs sharing no batch",0.78
+evo4-pairs,"Negative: Pearson r, pairs sharing no batch",0.71
+fp5-n50,"features for 50% of a fingerprint, median",184
+fp5-n50,"features for 50% of a fingerprint, min",33
+fp5-n50,"features for 50% of a fingerprint, max",232
+fp5-n50,largest single-feature contribution (%),7.3
+fp5-removal,phylum-enriched features among the quality-filtered features,3770
+fp5-removal,all features: features,44640
+fp5-removal,"all features: Mantel r, abundance",0.7487
+fp5-removal,"all features: Mantel r, detection",0.571
+fp5-removal,"all features: assigned to phylum (%), abundance",73.6
+fp5-removal,"all features: assigned to phylum (%), detection",92.1
+fp5-removal,enriched features removed: features,40870
+fp5-removal,"enriched features removed: Mantel r, abundance",0.7454
+fp5-removal,"enriched features removed: Mantel r, detection",0.5718
+fp5-removal,"enriched features removed: assigned to phylum (%), abundance",72.9
+fp5-removal,"enriched features removed: assigned to phylum (%), detection",90.7
+fp5-removal,"removed, in >=8 phyla: features",2328
+fp5-removal,"removed, in >=8 phyla: Mantel r, abundance",0.7901
+fp5-removal,"removed, in >=8 phyla: Mantel r, detection",0.6356
+fp5-removal,"removed, in >=8 phyla: assigned to phylum (%), abundance",59.3
+fp5-removal,"removed, in >=8 phyla: assigned to phylum (%), detection",74.3
+fp5-removal,"removed, in >=12 phyla: features",190
+fp5-removal,"removed, in >=12 phyla: Mantel r, abundance",0.7565
+fp5-removal,"removed, in >=12 phyla: Mantel r, detection",0.4643
+fp5-removal,"removed, in >=12 phyla: assigned to phylum (%), abundance",40.7
+fp5-removal,"removed, in >=12 phyla: assigned to phylum (%), detection",63.6
+fp5-removal,"removed, in all 16 phyla: features",1
+fp5-removal,"removed, in all 16 phyla: Mantel r, abundance",-0.1042
+fp5-removal,"removed, in all 16 phyla: Mantel r, detection",-0.1168
+fp5-removal,"removed, in all 16 phyla: assigned to phylum (%), abundance",4.3
+fp5-removal,"removed, in all 16 phyla: assigned to phylum (%), detection",4.3
+fp5-shared-heatmap,features in >=12 phyla after removal,190
+fp5-subsampling,"Positive: r with all features, 5% random features",0.82
+fp5-subsampling,"Negative: r with all features, 5% random features",0.85
+rec7-holdout-assignments,sample withheld: phyla with every culture in its own phylum,6
+rec7-holdout-assignments,sample withheld: lowest per-phylum accuracy (%),44.4
+rec7-holdout-assignments,genus withheld: phyla with every culture in its own phylum,3
+rec7-holdout-assignments,genus withheld: lowest per-phylum accuracy (%),0.0
+rec7-nist-check,"POS: species within 2-fold of the certified value, raw / class factor / class factor with chain length and double bonds (%)",31.9 / 54.6 / 68.1
+rec7-nist-check,POS: classes whose summed amount is within 1.5-fold after the class factor,8
+rec7-nist-check,"NEG: species within 2-fold of the certified value, raw / class factor / class factor with chain length and double bonds (%)",53.2 / 72.7 / 76.2
+rec7-nist-check,NEG: classes whose summed amount is within 1.5-fold after the class factor,6
+rec7-lipids,initial membrane lipids,4928
+rec7-lipids,misannotated,145
+rec7-lipids,cross-adduct duplicates,226
+rec7-lipids,DGDG after 17 min,25
+rec7-lipids,MGDG with a PC head group,51
+rec7-lipids,lipids kept,4481
+rec7-holdouts,cultures with signal,113
+rec7-holdouts,sample withheld: correct group (%),95.6
+rec7-holdouts,sample withheld: correct phylum (%),83.8
+rec7-holdouts,genus withheld: correct group (%),87.6
+rec7-holdouts,genus withheld: correct phylum (%),79.0
+rec7-holdouts,batch withheld: correct group (%),64.7
+rec7-holdouts,batch withheld: correct phylum (%),41.9
+rec7-holdouts,fold withheld: correct group (%),86.7
+rec7-holdouts,fold withheld: correct phylum (%),78.0
+rec7-additions,5% added: group recognised (%),80.7
+rec7-additions,5% added: phylum recognised (%),75.2
+rec7-additions,5% added: rise of the added group (points),2.9
+rec7-additions,10% added: group recognised (%),82.4
+rec7-additions,10% added: phylum recognised (%),74.8
+rec7-additions,10% added: rise of the added group (points),5.7
+rec7-additions,20% added: group recognised (%),83.4
+rec7-additions,20% added: phylum recognised (%),73.7
+rec7-additions,20% added: rise of the added group (points),11.2
+rec7-additions,40% added: group recognised (%),82.6
+rec7-additions,40% added: phylum recognised (%),71.3
+rec7-additions,40% added: rise of the added group (points),22.3
+cg-tiers,NEG: soil MS/MS features,8631
+cg-tiers,NEG: biological share of signal (%),78.4
+cg-tiers,NEG: T0_Annotated (% of signal),34.8
+cg-tiers,NEG: T0_Annotated (% of features),10.3
+cg-tiers,NEG: T1_Artifact_Redundant (% of signal),21.6
+cg-tiers,NEG: T1_Artifact_Redundant (% of features),19.8
+cg-tiers,NEG: T2_HighConf_NewClass (% of signal),6.8
+cg-tiers,NEG: T2_HighConf_NewClass (% of features),6.3
+cg-tiers,NEG: T3_ClassLevel_DiagMS2 (% of signal),16.2
+cg-tiers,NEG: T3_ClassLevel_DiagMS2 (% of features),28.0
+cg-tiers,NEG: T4_Unresolved_DarkMatter (% of signal),20.6
+cg-tiers,NEG: T4_Unresolved_DarkMatter (% of features),35.5
+cg-tiers,NEG: Blank / background (soil/blank < 3x) (% of signal),1.9
+cg-tiers,NEG: PEG / surfactant / salt cluster (% of signal),10.7
+cg-tiers,NEG: Iso / adduct of annotated lipid (% of signal),4.8
+cg-tiers,NEG: Poor / unfragmented MS2 (% of signal),4.2
+cg-tiers,NEG: Plastic antioxidants (Irgafos/Irganox) (% of signal),0.0
+cg-tiers,POS: soil MS/MS features,20249
+cg-tiers,POS: biological share of signal (%),72.6
+cg-tiers,POS: T0_Annotated (% of signal),30.3
+cg-tiers,POS: T0_Annotated (% of features),10.1
+cg-tiers,POS: T1_Artifact_Redundant (% of signal),27.4
+cg-tiers,POS: T1_Artifact_Redundant (% of features),35.0
+cg-tiers,POS: T2_HighConf_NewClass (% of signal),13.4
+cg-tiers,POS: T2_HighConf_NewClass (% of features),2.4
+cg-tiers,POS: T3_ClassLevel_DiagMS2 (% of signal),10.7
+cg-tiers,POS: T3_ClassLevel_DiagMS2 (% of features),17.8
+cg-tiers,POS: T4_Unresolved_DarkMatter (% of signal),18.2
+cg-tiers,POS: T4_Unresolved_DarkMatter (% of features),34.7
+cg-tiers,POS: Blank / background (soil/blank < 3x) (% of signal),14.4
+cg-tiers,POS: PEG / surfactant / salt cluster (% of signal),6.2
+cg-tiers,POS: Iso / adduct of annotated lipid (% of signal),5.4
+cg-tiers,POS: Poor / unfragmented MS2 (% of signal),1.2
+cg-tiers,POS: Plastic antioxidants (Irgafos/Irganox) (% of signal),0.2
+cg-pools,NEG: Aliphatic dark matter (% of biological signal),16.7
+cg-pools,NEG: Aliphatic dark matter (% of biological features),32.3
+cg-pools,NEG: Glycosides & polar (% of biological signal),0.0
+cg-pools,NEG: Glycosides & polar (% of biological features),0.0
+cg-pools,NEG: Intact membrane (% of biological signal),29.5
+cg-pools,NEG: Intact membrane (% of biological features),26.8
+cg-pools,NEG: P-sparing (OL/DGTS) (% of biological signal),0.3
+cg-pools,NEG: P-sparing (OL/DGTS) (% of biological features),0.4
+cg-pools,NEG: Polar / aromatic SOM (% of biological signal),9.5
+cg-pools,NEG: Polar / aromatic SOM (% of biological features),11.9
+cg-pools,NEG: Recalcitrant / sphingo (% of biological signal),1.2
+cg-pools,NEG: Recalcitrant / sphingo (% of biological features),1.5
+cg-pools,NEG: Stress & oxylipins (% of biological signal),8.6
+cg-pools,NEG: Stress & oxylipins (% of biological features),7.9
+cg-pools,NEG: Sulfated / sulfonolipids (% of biological signal),0.9
+cg-pools,NEG: Sulfated / sulfonolipids (% of biological features),1.8
+cg-pools,NEG: Turnover & acyl (% of biological signal),33.2
+cg-pools,NEG: Turnover & acyl (% of biological features),17.3
+cg-pools,POS: Aliphatic dark matter (% of biological signal),19.3
+cg-pools,POS: Aliphatic dark matter (% of biological features),43.5
+cg-pools,POS: Carbon storage (TG/CE/WE) (% of biological signal),11.9
+cg-pools,POS: Carbon storage (TG/CE/WE) (% of biological features),7.3
+cg-pools,POS: Glycosides & polar (% of biological signal),0.0
+cg-pools,POS: Glycosides & polar (% of biological features),0.1
+cg-pools,POS: Intact membrane (% of biological signal),33.3
+cg-pools,POS: Intact membrane (% of biological features),22.5
+cg-pools,POS: Microbial PHB storage (% of biological signal),16.4
+cg-pools,POS: Microbial PHB storage (% of biological features),2.8
+cg-pools,POS: Other annotated (% of biological signal),0.8
+cg-pools,POS: Other annotated (% of biological features),0.4
+cg-pools,POS: P-sparing (OL/DGTS) (% of biological signal),1.9
+cg-pools,POS: P-sparing (OL/DGTS) (% of biological features),1.8
+cg-pools,POS: Polar / aromatic SOM (% of biological signal),5.7
+cg-pools,POS: Polar / aromatic SOM (% of biological features),9.9
+cg-pools,POS: Recalcitrant / sphingo (% of biological signal),5.1
+cg-pools,POS: Recalcitrant / sphingo (% of biological features),6.6
+cg-pools,POS: Turnover & acyl (% of biological signal),5.5
+cg-pools,POS: Turnover & acyl (% of biological features),5.0
+cg-pool-tests,"NEG: Aliphatic dark matter, drought change (%)",1.3
+cg-pool-tests,"NEG: Aliphatic dark matter, future climate change (%)",0.7
+cg-pool-tests,"NEG: Glycosides & polar, drought change (%)",-18.5
+cg-pool-tests,"NEG: Glycosides & polar, future climate change (%)",-9.8
+cg-pool-tests,"NEG: Intact membrane, drought change (%)",-12.8
+cg-pool-tests,"NEG: Intact membrane, future climate change (%)",-2.1
+cg-pool-tests,"NEG: P-sparing (OL/DGTS), drought change (%)",-2.4
+cg-pool-tests,"NEG: P-sparing (OL/DGTS), future climate change (%)",3.5
+cg-pool-tests,"NEG: Polar / aromatic SOM, drought change (%)",31.9
+cg-pool-tests,"NEG: Polar / aromatic SOM, future climate change (%)",11.3
+cg-pool-tests,"NEG: Recalcitrant / sphingo, drought change (%)",11.3
+cg-pool-tests,"NEG: Recalcitrant / sphingo, future climate change (%)",-2.8
+cg-pool-tests,"NEG: Stress & oxylipins, drought change (%)",-13.1
+cg-pool-tests,"NEG: Stress & oxylipins, future climate change (%)",-11.3
+cg-pool-tests,"NEG: Sulfated / sulfonolipids, drought change (%)",-26.2
+cg-pool-tests,"NEG: Sulfated / sulfonolipids, future climate change (%)",-11.0
+cg-pool-tests,"NEG: Turnover & acyl, drought change (%)",6.5
+cg-pool-tests,"NEG: Turnover & acyl, future climate change (%)",1.5
+cg-pool-tests,"POS: Aliphatic dark matter, drought change (%)",1.6
+cg-pool-tests,"POS: Aliphatic dark matter, future climate change (%)",-0.3
+cg-pool-tests,"POS: Carbon storage (TG/CE/WE), drought change (%)",25.6
+cg-pool-tests,"POS: Carbon storage (TG/CE/WE), future climate change (%)",-3.3
+cg-pool-tests,"POS: Glycosides & polar, drought change (%)",25.6
+cg-pool-tests,"POS: Glycosides & polar, future climate change (%)",-8.4
+cg-pool-tests,"POS: Intact membrane, drought change (%)",-10.0
+cg-pool-tests,"POS: Intact membrane, future climate change (%)",5.7
+cg-pool-tests,"POS: Microbial PHB storage, drought change (%)",-4.9
+cg-pool-tests,"POS: Microbial PHB storage, future climate change (%)",-3.7
+cg-pool-tests,"POS: Other annotated, drought change (%)",-13.5
+cg-pool-tests,"POS: Other annotated, future climate change (%)",-4.7
+cg-pool-tests,"POS: P-sparing (OL/DGTS), drought change (%)",-15.3
+cg-pool-tests,"POS: P-sparing (OL/DGTS), future climate change (%)",-0.2
+cg-pool-tests,"POS: Polar / aromatic SOM, drought change (%)",23.4
+cg-pool-tests,"POS: Polar / aromatic SOM, future climate change (%)",-7.0
+cg-pool-tests,"POS: Recalcitrant / sphingo, drought change (%)",9.7
+cg-pool-tests,"POS: Recalcitrant / sphingo, future climate change (%)",-10.1
+cg-pool-tests,"POS: Turnover & acyl, drought change (%)",-0.9
+cg-pool-tests,"POS: Turnover & acyl, future climate change (%)",4.8
+cg-class-tests,lipid classes tested (one mode each),27
+cg-class-tests,"classes changing with drought, q < 0.05",3
+cg-class-tests,"classes changing with future climate, q < 0.05",0
+cg-class-tests,AEG (POS): drought change of share (%),-14.5
+cg-class-tests,AEG (POS): drought change per g soil (%),-21.5
+cg-class-tests,AEG (POS): drought q without soil 50,0.084
+cg-class-tests,AcHexSiE (POS): drought change of share (%),47.4
+cg-class-tests,AcHexSiE (POS): drought change per g soil (%),30.2
+cg-class-tests,AcHexSiE (POS): drought q without soil 50,0.289
+cg-class-tests,CE (POS): drought change of share (%),-29.4
+cg-class-tests,CE (POS): drought change per g soil (%),-38.1
+cg-class-tests,CE (POS): drought q without soil 50,0.058
+cg-class-tests,CL (NEG): drought change of share (%),10.6
+cg-class-tests,CL (NEG): drought change per g soil (%),-4.7
+cg-class-tests,CL (NEG): drought q without soil 50,0.045
+cg-class-tests,Cer (POS): drought change of share (%),-10.8
+cg-class-tests,Cer (POS): drought change per g soil (%),-19.8
+cg-class-tests,Cer (POS): drought q without soil 50,0.158
+cg-class-tests,DEG (POS): drought change of share (%),-21.3
+cg-class-tests,DEG (POS): drought change per g soil (%),-29.0
+cg-class-tests,DEG (POS): drought q without soil 50,0.058
+cg-class-tests,DG (POS): drought change of share (%),3.5
+cg-class-tests,DG (POS): drought change per g soil (%),-6.8
+cg-class-tests,DG (POS): drought q without soil 50,0.559
+cg-class-tests,DGDG (NEG): drought change of share (%),-3.9
+cg-class-tests,DGDG (NEG): drought change per g soil (%),-16.3
+cg-class-tests,DGDG (NEG): drought q without soil 50,0.577
+cg-class-tests,FA (NEG): drought change of share (%),8.5
+cg-class-tests,FA (NEG): drought change per g soil (%),0.1
+cg-class-tests,FA (NEG): drought q without soil 50,0.158
+cg-class-tests,Hex1Cer (POS): drought change of share (%),-7.2
+cg-class-tests,Hex1Cer (POS): drought change per g soil (%),-19.7
+cg-class-tests,Hex1Cer (POS): drought q without soil 50,0.905
+cg-class-tests,Hex2Cer (POS): drought change of share (%),-40.0
+cg-class-tests,Hex2Cer (POS): drought change per g soil (%),-41.0
+cg-class-tests,Hex2Cer (POS): drought q without soil 50,0.177
+cg-class-tests,HexCer (POS): drought change of share (%),-20.0
+cg-class-tests,HexCer (POS): drought change per g soil (%),-23.7
+cg-class-tests,HexCer (POS): drought q without soil 50,0.591
+cg-class-tests,LPA (NEG): drought change of share (%),-32.7
+cg-class-tests,LPA (NEG): drought change per g soil (%),-41.8
+cg-class-tests,LPA (NEG): drought q without soil 50,0.532
+cg-class-tests,LPC (POS): drought change of share (%),-36.7
+cg-class-tests,LPC (POS): drought change per g soil (%),-42.3
+cg-class-tests,LPC (POS): drought q without soil 50,0.058
+cg-class-tests,LPE (NEG): drought change of share (%),-58.7
+cg-class-tests,LPE (NEG): drought change per g soil (%),-62.6
+cg-class-tests,LPE (NEG): drought q without soil 50,0.045
+cg-class-tests,LPI (NEG): drought change of share (%),4.0
+cg-class-tests,LPI (NEG): drought change per g soil (%),-3.5
+cg-class-tests,LPI (NEG): drought q without soil 50,0.533
+cg-class-tests,MG (POS): drought change of share (%),-2.4
+cg-class-tests,MG (POS): drought change per g soil (%),-11.1
+cg-class-tests,MG (POS): drought q without soil 50,0.675
+cg-class-tests,MGDG (POS): drought change of share (%),-16.4
+cg-class-tests,MGDG (POS): drought change per g soil (%),-23.9
+cg-class-tests,MGDG (POS): drought q without soil 50,0.473
+cg-class-tests,PA (NEG): drought change of share (%),-28.4
+cg-class-tests,PA (NEG): drought change per g soil (%),-38.4
+cg-class-tests,PA (NEG): drought q without soil 50,0.591
+cg-class-tests,PC (POS): drought change of share (%),-6.9
+cg-class-tests,PC (POS): drought change per g soil (%),-13.9
+cg-class-tests,PC (POS): drought q without soil 50,0.473
+cg-class-tests,PE (NEG): drought change of share (%),-27.0
+cg-class-tests,PE (NEG): drought change per g soil (%),-32.5
+cg-class-tests,PE (NEG): drought q without soil 50,0.058
+cg-class-tests,PG+BMP (NEG): drought change of share (%),-43.7
+cg-class-tests,PG+BMP (NEG): drought change per g soil (%),-49.5
+cg-class-tests,PG+BMP (NEG): drought q without soil 50,0.045
+cg-class-tests,PI (NEG): drought change of share (%),1.6
+cg-class-tests,PI (NEG): drought change per g soil (%),-7.2
+cg-class-tests,PI (NEG): drought q without soil 50,0.532
+cg-class-tests,PS (NEG): drought change of share (%),14.8
+cg-class-tests,PS (NEG): drought change per g soil (%),8.5
+cg-class-tests,PS (NEG): drought q without soil 50,0.533
+cg-class-tests,SM (POS): drought change of share (%),-21.0
+cg-class-tests,SM (POS): drought change per g soil (%),-27.6
+cg-class-tests,SM (POS): drought q without soil 50,0.149
+cg-class-tests,SQDG (NEG): drought change of share (%),-7.2
+cg-class-tests,SQDG (NEG): drought change per g soil (%),-19.4
+cg-class-tests,SQDG (NEG): drought q without soil 50,0.648
+cg-class-tests,TG (POS): drought change of share (%),25.9
+cg-class-tests,TG (POS): drought change per g soil (%),16.5
+cg-class-tests,TG (POS): drought q without soil 50,0.135
+cg-community-tests,"bacterial share of biomass: drought change (%), 11 plots",-21.9
+cg-community-tests,"fungi:bacteria: drought change (%), 11 plots",76.0
+cg-community-tests,"fungal share of biomass: drought change (%), 11 plots",32.9
+cg-community-tests,"plant-root share of biomass: drought change (%), 11 plots",44.7
+cg-community-tests,"animal and protist share of biomass: drought change (%), 11 plots",17.8
+cg-community-tests,"protist marker lipids: drought change (%), 11 plots",-29.5
+cg-community-tests,"animal marker lipids: drought change (%), 11 plots",-11.6
+cg-community-tests,"mean chain length: drought change (%), 11 plots",0.6
+cg-community-tests,"saturated chains: drought change (%), 11 plots",-2.4
+cg-community-tests,"double bonds per chain: drought change (%), 11 plots",2.3
+cg-community-tests,"bacterial share of biomass, control (%)",22.5
+cg-community-robustness,"bacterial drought change, range over 6 estimators x 6 normalisations (%)",-53 to -22
+cg-tg-family-tests,"TG rich in 16:1 (C46-50, 1-3 double bonds): control and drought (% of soil signal)",0.64 and 1.25
+cg-tg-family-tests,other TG: control and drought (% of soil signal),2.65 and 2.54
+cg-network-numbers,soil-atlas chain pairs agree (%),81.9
+cg-network-numbers,chain pairs agree by chance (%),8.6
+cg-network-numbers,soil families linked to atlas families,72
+cg-network-numbers,soil families linked by chance (decoys),12
+cg-network-numbers,soil molecular families (core network),234
+cg-network-numbers,atlas molecular families,2579
+cg-network-numbers,atlas families shared by groups,1814
+cg-network-numbers,atlas families specific to one phylum,539
+cg-network-numbers,atlas families specific to one group,226
+cg-network-numbers,TG(16:1/16:1/16:1): best cosine to any atlas culture,0.631
+cg-network-numbers,TG network: molecules in the largest component (cosine >= 0.7),313
+cg-network-numbers,TG with 16:1 as main chain: drought log2 change,0.8083
+cg-network-numbers,TG with 16:1 as main chain: drought P,0.1
+cg-network-numbers,soil molecular families with drought P < 0.05,29
+cg-network-numbers,core soil signal in molecular families (%),71.2
+cg-network-numbers,soil signal in atlas-linked families (%),19.88
+cg-network-numbers,soil signal in group-specific families (%),9.18
+cg-plfa-markers,"i15:0, a15:0: % of atlas signal from the assumed group",90.8
+cg-plfa-markers,10Me18:0: % of atlas signal from the assumed group,81.5
+cg-plfa-markers,cy19:0: % of atlas signal from the assumed group,46.4
+cg-plfa-markers,16:1ω7: % of atlas signal from the assumed group,7.4
+cg-plfa-markers,18:1ω7: % of atlas signal from the assumed group,4.8
+cg-plfa-markers,"18:2ω6,9: % of atlas signal from the assumed group",35.5
+sup-sharing-neg,"quality set features, negative mode",22811
+sup-sharing-neg,"median % of the smaller phylum, negative mode",52.9
+sup-sharing-neg,"Spearman of pair sharing, positive vs negative mode",0.84
+sup-clades,POS: Dikarya exclusive features,238
+sup-clades,POS: Ecdysozoa exclusive features,0
+sup-clades,POS: Amoebozoa exclusive features,0
+sup-clades,POS: All Animalia exclusive features,0
+sup-clades,POS: All Archaea exclusive features,35
+sup-clades,POS: All Fungi exclusive features,194
+sup-clades,POS: All Bacteria exclusive features,17
+sup-clades,POS: All Plantae exclusive features,526
+sup-clades,POS: Opisthokonta exclusive features,23
+sup-clades,NEG: Dikarya exclusive features,146
+sup-clades,NEG: Ecdysozoa exclusive features,0
+sup-clades,NEG: Amoebozoa exclusive features,0
+sup-clades,NEG: All Animalia exclusive features,0
+sup-clades,NEG: All Archaea exclusive features,10
+sup-clades,NEG: All Fungi exclusive features,95
+sup-clades,NEG: All Bacteria exclusive features,6
+sup-clades,NEG: All Plantae exclusive features,635
+sup-clades,NEG: Opisthokonta exclusive features,4
+sup-annotation-tiers,POS: enriched features annotated to a class (%),21.6
+sup-annotation-tiers,NEG: enriched features annotated to a class (%),21.1
+sup-ordination,POS: silhouette by organism group,0.1
+sup-ordination,POS: silhouette by batch,0.082
+sup-ordination,NEG: silhouette by organism group,0.119
+sup-ordination,NEG: silhouette by batch,0.105
+sup-within-batch-mantel,POS: Mantel r within batches,0.59 to 0.90
+sup-within-batch-mantel,NEG: Mantel r within batches,0.48 to 0.93
+sup-class-composition,POS: annotated enriched features,3347
+sup-class-composition,NEG: annotated enriched features,3258
+ref-unit-inventory,"analysis units, positive / negative",161 / 178
+data-atlas,POS: phylum-enriched features,15464
+data-atlas,"POS: annotated (Gold, Silver or Bronze, %)",21.6
+data-atlas,NEG: phylum-enriched features,15462
+data-atlas,"NEG: annotated (Gold, Silver or Bronze, %)",21.1
+cg-pool-tests-sensitivity,"NEG: Aliphatic dark matter, drought change per g soil (%)",-8.7
+cg-pool-tests-sensitivity,"NEG: Glycosides & polar, drought change per g soil (%)",-27.8
+cg-pool-tests-sensitivity,"NEG: Intact membrane, drought change per g soil (%)",-21.3
+cg-pool-tests-sensitivity,"NEG: P-sparing (OL/DGTS), drought change per g soil (%)",-9.3
+cg-pool-tests-sensitivity,"NEG: Polar / aromatic SOM, drought change per g soil (%)",24.9
+cg-pool-tests-sensitivity,"NEG: Recalcitrant / sphingo, drought change per g soil (%)",-1.4
+cg-pool-tests-sensitivity,"NEG: Stress & oxylipins, drought change per g soil (%)",-22.1
+cg-pool-tests-sensitivity,"NEG: Sulfated / sulfonolipids, drought change per g soil (%)",-36.9
+cg-pool-tests-sensitivity,"NEG: Turnover & acyl, drought change per g soil (%)",-2.1
+cg-pool-tests-sensitivity,"POS: Aliphatic dark matter, drought change per g soil (%)",-7.7
+cg-pool-tests-sensitivity,"POS: Carbon storage (TG/CE/WE), drought change per g soil (%)",16.0
+cg-pool-tests-sensitivity,"POS: Glycosides & polar, drought change per g soil (%)",17.0
+cg-pool-tests-sensitivity,"POS: Intact membrane, drought change per g soil (%)",-17.1
+cg-pool-tests-sensitivity,"POS: Microbial PHB storage, drought change per g soil (%)",-13.8
+cg-pool-tests-sensitivity,"POS: Other annotated, drought change per g soil (%)",-20.8
+cg-pool-tests-sensitivity,"POS: P-sparing (OL/DGTS), drought change per g soil (%)",-21.5
+cg-pool-tests-sensitivity,"POS: Polar / aromatic SOM, drought change per g soil (%)",10.9
+cg-pool-tests-sensitivity,"POS: Recalcitrant / sphingo, drought change per g soil (%)",-0.6
+cg-pool-tests-sensitivity,"POS: Turnover & acyl, drought change per g soil (%)",-11.4

@@ -1,0 +1,229 @@
+polarity,soil_id,climate,drought,pool,pct_of_bio,raw_pool_area,weight_g,low_biomass_flag,raw_pool_area_per_g,total_bio_area_per_g
+POS,19,ambient,control,Aliphatic dark matter,19.4944,384337609.92,2.054,False,187116655.27,959847101.22
+POS,22,ambient,control,Aliphatic dark matter,18.3586,439508870.65,1.965,False,223668636.46,1218333107.15
+POS,27,future,drought,Aliphatic dark matter,18.3716,472814315.55,2.071,False,228302421.8,1242690821.04
+POS,28,ambient,drought,Aliphatic dark matter,19.409,583037601.9,2.048,False,284686329.05,1466774848.58
+POS,35,future,control,Aliphatic dark matter,18.1499,534344940.74,2.065,False,258762683.17,1425695181.13
+POS,36,ambient,control,Aliphatic dark matter,19.7952,634428018.84,2.063,False,307526911.7,1553541362.19
+POS,40,future,control,Aliphatic dark matter,19.4425,507165969.51,2.032,False,249589551.92,1283731790.38
+POS,43,future,drought,Aliphatic dark matter,20.9359,457972547.26,2.028,False,225824727.44,1078647151.58
+POS,44,ambient,drought,Aliphatic dark matter,19.1408,547787263.28,2.063,False,265529453.84,1387242769.31
+POS,48,future,drought,Aliphatic dark matter,19.0908,519399724.74,2.027,False,256240614.08,1342221396.65
+POS,49,ambient,drought,Aliphatic dark matter,19.7773,372904332.02,2.082,False,179108708.95,905627975.93
+POS,52,future,control,Aliphatic dark matter,19.6103,675830438.54,2.033,False,332430122.25,1695179295.27
+POS,19,ambient,control,Carbon storage (TG/CE/WE),14.0775,277542375.35,2.054,False,135122870.18,959847101.22
+POS,22,ambient,control,Carbon storage (TG/CE/WE),12.5107,299509366.28,1.965,False,152422069.35,1218333107.15
+POS,27,future,drought,Carbon storage (TG/CE/WE),11.8347,304579211.96,2.071,False,147068668.26,1242690821.04
+POS,28,ambient,drought,Carbon storage (TG/CE/WE),12.6911,381235139.03,2.048,False,186149970.23,1466774848.58
+POS,35,future,control,Carbon storage (TG/CE/WE),8.7678,258129825.6,2.065,False,125002336.85,1425695181.13
+POS,36,ambient,control,Carbon storage (TG/CE/WE),7.4926,240135116.0,2.063,False,116400928.75,1553541362.19
+POS,40,future,control,Carbon storage (TG/CE/WE),9.5181,248284141.38,2.032,False,122187077.45,1283731790.38
+POS,43,future,drought,Carbon storage (TG/CE/WE),14.8422,324673193.4,2.028,False,160095263.02,1078647151.58
+POS,44,ambient,drought,Carbon storage (TG/CE/WE),12.4302,355736485.36,2.063,False,172436493.15,1387242769.31
+POS,48,future,drought,Carbon storage (TG/CE/WE),14.4113,392086975.06,2.027,False,193432153.46,1342221396.65
+POS,49,ambient,drought,Carbon storage (TG/CE/WE),14.6178,275621225.92,2.082,False,132382913.51,905627975.93
+POS,52,future,control,Carbon storage (TG/CE/WE),12.0106,413921253.55,2.033,False,203601206.86,1695179295.27
+POS,19,ambient,control,Glycosides & polar,0.0366,720657.38,2.054,False,350855.59,959847101.22
+POS,22,ambient,control,Glycosides & polar,0.0269,643189.54,1.965,False,327322.92,1218333107.15
+POS,27,future,drought,Glycosides & polar,0.0397,1021011.75,2.071,False,493004.22,1242690821.04
+POS,28,ambient,drought,Glycosides & polar,0.0424,1273143.65,2.048,False,621652.17,1466774848.58
+POS,35,future,control,Glycosides & polar,0.0284,835033.39,2.065,False,404374.52,1425695181.13
+POS,36,ambient,control,Glycosides & polar,0.0263,841944.18,2.063,False,408116.42,1553541362.19
+POS,40,future,control,Glycosides & polar,0.0253,660235.24,2.032,False,324918.92,1283731790.38
+POS,43,future,drought,Glycosides & polar,0.0354,774756.7,2.028,False,382029.93,1078647151.58
+POS,44,ambient,drought,Glycosides & polar,0.0281,804342.93,2.063,False,389889.93,1387242769.31
+POS,48,future,drought,Glycosides & polar,0.0278,756743.23,2.027,False,373331.64,1342221396.65
+POS,49,ambient,drought,Glycosides & polar,0.0359,676669.93,2.082,False,325009.57,905627975.93
+POS,52,future,control,Glycosides & polar,0.0232,800120.62,2.033,False,393566.46,1695179295.27
+POS,19,ambient,control,Intact membrane,34.4968,680114042.73,2.054,False,331116865.98,959847101.22
+POS,22,ambient,control,Intact membrane,31.0478,743291362.88,1.965,False,378265324.62,1218333107.15
+POS,27,future,drought,Intact membrane,33.2029,854514924.0,2.071,False,412609813.61,1242690821.04
+POS,28,ambient,drought,Intact membrane,30.6074,919433412.08,2.048,False,448942095.74,1466774848.58
+POS,35,future,control,Intact membrane,37.776,1112148303.87,2.065,False,538570607.2,1425695181.13
+POS,36,ambient,control,Intact membrane,35.796,1147247394.7,2.063,False,556106347.41,1553541362.19
+POS,40,future,control,Intact membrane,37.6362,981755697.08,2.032,False,483147488.72,1283731790.38
+POS,43,future,drought,Intact membrane,30.4425,665929506.94,2.028,False,328367606.97,1078647151.58
+POS,44,ambient,drought,Intact membrane,34.5467,988685085.98,2.063,False,479246285.01,1387242769.31
+POS,48,future,drought,Intact membrane,32.8097,892647831.29,2.027,False,440378801.82,1342221396.65
+POS,49,ambient,drought,Intact membrane,26.5282,500194176.95,2.082,False,240246962.99,905627975.93
+POS,52,future,control,Intact membrane,32.1846,1109179379.61,2.033,False,545587496.12,1695179295.27
+POS,19,ambient,control,Microbial PHB storage,11.5172,227064370.55,2.054,False,110547405.33,959847101.22
+POS,22,ambient,control,Microbial PHB storage,20.2892,485728340.91,1.965,False,247189995.37,1218333107.15
+POS,27,future,drought,Microbial PHB storage,16.3658,421192818.59,2.071,False,203376542.05,1242690821.04
+POS,28,ambient,drought,Microbial PHB storage,17.558,527435349.91,2.048,False,257536791.95,1466774848.58
+POS,35,future,control,Microbial PHB storage,17.7645,522996422.22,2.065,False,253267032.55,1425695181.13
+POS,36,ambient,control,Microbial PHB storage,17.8628,572494385.34,2.063,False,277505761.19,1553541362.19
+POS,40,future,control,Microbial PHB storage,16.6999,435624824.79,2.032,False,214382295.67,1283731790.38
+POS,43,future,drought,Microbial PHB storage,14.3867,314709226.87,2.028,False,155182064.53,1078647151.58
+POS,44,ambient,drought,Microbial PHB storage,16.1555,462351379.72,2.063,False,224116034.77,1387242769.31
+POS,48,future,drought,Microbial PHB storage,14.646,398471943.85,2.027,False,196582113.39,1342221396.65
+POS,49,ambient,drought,Microbial PHB storage,15.8561,298968913.42,2.082,False,143596980.51,905627975.93
+POS,52,future,control,Microbial PHB storage,15.6917,540784606.45,2.033,False,266003249.61,1695179295.27
+POS,19,ambient,control,Other annotated,0.9591,18908621.25,2.054,False,9205755.23,959847101.22
+POS,22,ambient,control,Other annotated,0.8552,20474346.25,1.965,False,10419514.63,1218333107.15
+POS,27,future,drought,Other annotated,0.6804,17511550.64,2.071,False,8455601.47,1242690821.04
+POS,28,ambient,drought,Other annotated,0.8323,25001894.67,2.048,False,12207956.38,1466774848.58
+POS,35,future,control,Other annotated,0.8215,24184170.76,2.065,False,11711462.84,1425695181.13
+POS,36,ambient,control,Other annotated,0.9189,29449824.86,2.063,False,14275242.3,1553541362.19
+POS,40,future,control,Other annotated,0.8276,21587671.01,2.032,False,10623853.84,1283731790.38
+POS,43,future,drought,Other annotated,0.7221,15795965.66,2.028,False,7788937.7,1078647151.58
+POS,44,ambient,drought,Other annotated,0.8093,23160199.08,2.063,False,11226465.87,1387242769.31
+POS,48,future,drought,Other annotated,0.8468,23039564.57,2.027,False,11366336.74,1342221396.65
+POS,49,ambient,drought,Other annotated,0.7649,14421802.44,2.082,False,6926898.39,905627975.93
+POS,52,future,control,Other annotated,1.0008,34490742.53,2.033,False,16965441.48,1695179295.27
+POS,19,ambient,control,P-sparing (OL/DGTS),2.3864,47048475.87,2.054,False,22905781.82,959847101.22
+POS,22,ambient,control,P-sparing (OL/DGTS),1.839,44027042.67,1.965,False,22405619.68,1218333107.15
+POS,27,future,drought,P-sparing (OL/DGTS),2.0011,51499845.13,2.071,False,24867139.13,1242690821.04
+POS,28,ambient,drought,P-sparing (OL/DGTS),1.8023,54140641.78,2.048,False,26435860.24,1466774848.58
+POS,35,future,control,P-sparing (OL/DGTS),2.1332,62803094.4,2.065,False,30413120.78,1425695181.13
+POS,36,ambient,control,P-sparing (OL/DGTS),2.1817,69922117.5,2.063,False,33893416.14,1553541362.19
+POS,40,future,control,P-sparing (OL/DGTS),2.1029,54854423.01,2.032,False,26995286.92,1283731790.38
+POS,43,future,drought,P-sparing (OL/DGTS),1.7675,38664314.68,2.028,False,19065243.92,1078647151.58
+POS,44,ambient,drought,P-sparing (OL/DGTS),1.8007,51534201.58,2.063,False,24980223.74,1387242769.31
+POS,48,future,drought,P-sparing (OL/DGTS),1.6717,45481269.82,2.027,False,22437725.62,1342221396.65
+POS,49,ambient,drought,P-sparing (OL/DGTS),1.5079,28431783.23,2.082,False,13655995.79,905627975.93
+POS,52,future,control,P-sparing (OL/DGTS),1.8148,62542188.22,2.033,False,30763496.42,1695179295.27
+POS,19,ambient,control,Polar / aromatic SOM,6.5948,130017757.17,2.054,False,63299784.41,959847101.22
+POS,22,ambient,control,Polar / aromatic SOM,5.025,120299823.99,1.965,False,61221284.47,1218333107.15
+POS,27,future,drought,Polar / aromatic SOM,6.8162,175423352.99,2.071,False,84704661.03,1242690821.04
+POS,28,ambient,drought,Polar / aromatic SOM,5.318,159751056.81,2.048,False,78003445.71,1466774848.58
+POS,35,future,control,Polar / aromatic SOM,4.6889,138042762.92,2.065,False,66848795.6,1425695181.13
+POS,36,ambient,control,Polar / aromatic SOM,5.2275,167540321.51,2.063,False,81211983.28,1553541362.19
+POS,40,future,control,Polar / aromatic SOM,4.7434,123734372.56,2.032,False,60892899.88,1283731790.38
+POS,43,future,drought,Polar / aromatic SOM,6.3346,138568922.84,2.028,False,68327871.22,1078647151.58
+POS,44,ambient,drought,Polar / aromatic SOM,5.4585,156214831.74,2.063,False,75722167.59,1387242769.31
+POS,48,future,drought,Polar / aromatic SOM,6.1193,166486748.74,2.027,False,82134557.84,1342221396.65
+POS,49,ambient,drought,Polar / aromatic SOM,8.9337,168446947.01,2.082,False,80906314.61,905627975.93
+POS,52,future,control,Polar / aromatic SOM,5.3135,183118194.89,2.033,False,90072894.68,1695179295.27
+POS,19,ambient,control,Recalcitrant / sphingo,5.3035,104560604.93,2.054,False,50905844.66,959847101.22
+POS,22,ambient,control,Recalcitrant / sphingo,4.5172,108142462.8,1.965,False,55034332.22,1218333107.15
+POS,27,future,drought,Recalcitrant / sphingo,4.8069,123711590.83,2.071,False,59735195.96,1242690821.04
+POS,28,ambient,drought,Recalcitrant / sphingo,6.8861,206855010.91,2.048,False,101003423.3,1466774848.58
+POS,35,future,control,Recalcitrant / sphingo,4.4097,129825681.58,2.065,False,62869579.46,1425695181.13
+POS,36,ambient,control,Recalcitrant / sphingo,4.9431,158424793.99,2.063,False,76793404.74,1553541362.19
+POS,40,future,control,Recalcitrant / sphingo,4.2176,110016659.21,2.032,False,54142056.7,1283731790.38
+POS,43,future,drought,Recalcitrant / sphingo,4.9298,107840122.62,2.028,False,53175602.87,1078647151.58
+POS,44,ambient,drought,Recalcitrant / sphingo,4.3557,124654758.02,2.063,False,60424022.31,1387242769.31
+POS,48,future,drought,Recalcitrant / sphingo,4.8188,131103065.03,2.027,False,64678374.46,1342221396.65
+POS,49,ambient,drought,Recalcitrant / sphingo,6.2019,116937571.5,2.082,False,56165980.55,905627975.93
+POS,52,future,control,Recalcitrant / sphingo,5.7747,199012700.49,2.033,False,97891146.33,1695179295.27
+POS,19,ambient,control,Turnover & acyl,5.1337,101211430.77,2.054,False,49275282.75,959847101.22
+POS,22,ambient,control,Turnover & acyl,5.5304,132399749.57,1.965,False,67379007.42,1218333107.15
+POS,27,future,drought,Turnover & acyl,5.8806,151344068.93,2.071,False,73077773.51,1242690821.04
+POS,28,ambient,drought,Turnover & acyl,4.8533,145791639.15,2.048,False,71187323.81,1466774848.58
+POS,35,future,control,Turnover & acyl,5.4602,160750313.55,2.065,False,77845188.16,1425695181.13
+POS,36,ambient,control,Turnover & acyl,5.7558,184471913.27,2.063,False,89419250.25,1553541362.19
+POS,40,future,control,Turnover & acyl,4.7865,124859004.27,2.032,False,61446360.37,1283731790.38
+POS,43,future,drought,Turnover & acyl,5.6031,122567866.43,2.028,False,60437803.96,1078647151.58
+POS,44,ambient,drought,Turnover & acyl,5.2746,150953285.39,2.063,False,73171733.1,1387242769.31
+POS,48,future,drought,Turnover & acyl,5.5578,151208904.67,2.027,False,74597387.6,1342221396.65
+POS,49,ambient,drought,Turnover & acyl,5.7763,108914023.45,2.082,False,52312211.07,905627975.93
+POS,52,future,control,Turnover & acyl,6.5757,226619882.39,2.033,False,111470675.06,1695179295.27
+NEG,19,ambient,control,Aliphatic dark matter,15.2908,42118643.7,2.054,False,20505668.79,134105030.6
+NEG,22,ambient,control,Aliphatic dark matter,17.0587,49026999.05,1.965,False,24950126.75,146260648.74
+NEG,27,future,drought,Aliphatic dark matter,18.6111,67800033.56,2.071,False,32737824.03,175904615.16
+NEG,28,ambient,drought,Aliphatic dark matter,16.0638,55225119.55,2.048,False,26965390.4,167864717.64
+NEG,35,future,control,Aliphatic dark matter,15.6941,59555594.9,2.065,False,28840481.79,183766712.8
+NEG,36,ambient,control,Aliphatic dark matter,17.267,75095773.87,2.063,False,36401247.64,210813376.47
+NEG,40,future,control,Aliphatic dark matter,16.4469,56229494.18,2.032,False,27671995.17,168250430.51
+NEG,43,future,drought,Aliphatic dark matter,16.9866,46890921.96,2.028,False,23121756.39,136117567.55
+NEG,44,ambient,drought,Aliphatic dark matter,16.0033,58633995.94,2.063,False,28421713.98,177599374.89
+NEG,49,ambient,drought,Aliphatic dark matter,17.6053,39808334.59,2.082,False,19120237.55,108605131.91
+NEG,50,future,drought,Aliphatic dark matter,14.9893,5454641.76,0.178,True,30644054.8,204439647.53
+NEG,52,future,control,Aliphatic dark matter,17.2076,77204401.12,2.033,False,37975603.11,220691068.58
+NEG,19,ambient,control,Glycosides & polar,0.0307,84673.58,2.054,False,41223.75,134105030.6
+NEG,22,ambient,control,Glycosides & polar,0.0373,107097.57,1.965,False,54502.58,146260648.74
+NEG,27,future,drought,Glycosides & polar,0.0187,68133.75,2.071,False,32898.96,175904615.16
+NEG,28,ambient,drought,Glycosides & polar,0.0401,137750.48,2.048,False,67260.98,167864717.64
+NEG,35,future,control,Glycosides & polar,0.0378,143561.79,2.065,False,69521.45,183766712.8
+NEG,36,ambient,control,Glycosides & polar,0.0367,159560.91,2.063,False,77344.12,210813376.47
+NEG,40,future,control,Glycosides & polar,0.044,150423.29,2.032,False,74027.21,168250430.51
+NEG,43,future,drought,Glycosides & polar,0.0356,98379.34,2.028,False,48510.52,136117567.55
+NEG,44,ambient,drought,Glycosides & polar,0.0263,96305.71,2.063,False,46682.36,177599374.89
+NEG,49,ambient,drought,Glycosides & polar,0.0343,77448.53,2.082,False,37199.1,108605131.91
+NEG,50,future,drought,Glycosides & polar,0.0204,7421.45,0.178,True,41693.54,204439647.53
+NEG,52,future,control,Glycosides & polar,0.0287,128590.81,2.033,False,63251.75,220691068.58
+NEG,19,ambient,control,Intact membrane,31.0095,85416286.29,2.054,False,41585338.99,134105030.6
+NEG,22,ambient,control,Intact membrane,30.3136,87122041.37,1.965,False,44336916.73,146260648.74
+NEG,27,future,drought,Intact membrane,26.0251,94809120.19,2.071,False,45779391.69,175904615.16
+NEG,28,ambient,drought,Intact membrane,29.6671,101991552.23,2.048,False,49800562.61,167864717.64
+NEG,35,future,control,Intact membrane,31.5949,119895836.85,2.065,False,58060937.94,183766712.8
+NEG,36,ambient,control,Intact membrane,28.9518,125913834.72,2.063,False,61034335.78,210813376.47
+NEG,40,future,control,Intact membrane,32.445,110924628.9,2.032,False,54588892.18,168250430.51
+NEG,43,future,drought,Intact membrane,30.4183,83968762.83,2.028,False,41404715.4,136117567.55
+NEG,44,ambient,drought,Intact membrane,28.2182,103388049.55,2.063,False,50115389.99,177599374.89
+NEG,49,ambient,drought,Intact membrane,26.4612,59832907.54,2.082,False,28738188.06,108605131.91
+NEG,50,future,drought,Intact membrane,20.1199,7321697.9,0.178,True,41133134.29,204439647.53
+NEG,52,future,control,Intact membrane,30.3214,136041405.82,2.033,False,66916579.35,220691068.58
+NEG,19,ambient,control,P-sparing (OL/DGTS),0.2655,731350.01,2.054,False,356061.35,134105030.6
+NEG,22,ambient,control,P-sparing (OL/DGTS),0.2561,736106.44,1.965,False,374608.87,146260648.74
+NEG,27,future,drought,P-sparing (OL/DGTS),0.271,987203.72,2.071,False,476679.73,175904615.16
+NEG,28,ambient,drought,P-sparing (OL/DGTS),0.2661,914870.08,2.048,False,446713.91,167864717.64
+NEG,35,future,control,P-sparing (OL/DGTS),0.2874,1090581.13,2.065,False,528126.45,183766712.8
+NEG,36,ambient,control,P-sparing (OL/DGTS),0.2401,1044381.82,2.063,False,506244.22,210813376.47
+NEG,40,future,control,P-sparing (OL/DGTS),0.2687,918754.86,2.032,False,452143.14,168250430.51
+NEG,43,future,drought,P-sparing (OL/DGTS),0.2352,649145.07,2.028,False,320091.26,136117567.55
+NEG,44,ambient,drought,P-sparing (OL/DGTS),0.2341,857756.91,2.063,False,415781.35,177599374.89
+NEG,49,ambient,drought,P-sparing (OL/DGTS),0.2299,519916.35,2.082,False,249719.67,108605131.91
+NEG,50,future,drought,P-sparing (OL/DGTS),0.2634,95845.09,0.178,True,538455.58,204439647.53
+NEG,52,future,control,P-sparing (OL/DGTS),0.2181,978562.23,2.033,False,481339.02,220691068.58
+NEG,19,ambient,control,Polar / aromatic SOM,10.165,27999649.26,2.054,False,13631766.92,134105030.6
+NEG,22,ambient,control,Polar / aromatic SOM,8.8246,25362101.76,1.965,False,12906922.01,146260648.74
+NEG,27,future,drought,Polar / aromatic SOM,9.8175,35765078.23,2.071,False,17269472.83,175904615.16
+NEG,28,ambient,drought,Polar / aromatic SOM,9.6351,33124187.03,2.048,False,16173919.45,167864717.64
+NEG,35,future,control,Polar / aromatic SOM,9.5863,36378068.09,2.065,False,17616497.86,183766712.8
+NEG,36,ambient,control,Polar / aromatic SOM,8.9205,38796181.51,2.063,False,18805710.86,210813376.47
+NEG,40,future,control,Polar / aromatic SOM,8.4142,28766986.21,2.032,False,14156981.4,168250430.51
+NEG,43,future,drought,Polar / aromatic SOM,9.9787,27545959.14,2.028,False,13582820.09,136117567.55
+NEG,44,ambient,drought,Polar / aromatic SOM,9.9916,36607992.43,2.063,False,17745027.84,177599374.89
+NEG,49,ambient,drought,Polar / aromatic SOM,11.6894,26431584.88,2.082,False,12695285.73,108605131.91
+NEG,50,future,drought,Polar / aromatic SOM,20.0904,7310931.75,0.178,True,41072650.27,204439647.53
+NEG,52,future,control,Polar / aromatic SOM,8.0626,36173930.93,2.033,False,17793374.78,220691068.58
+NEG,19,ambient,control,Recalcitrant / sphingo,1.2433,3424767.53,2.054,False,1667364.91,134105030.6
+NEG,22,ambient,control,Recalcitrant / sphingo,1.3705,3938911.09,1.965,False,2004534.91,146260648.74
+NEG,27,future,drought,Recalcitrant / sphingo,1.1493,4186835.12,2.071,False,2021649.02,175904615.16
+NEG,28,ambient,drought,Recalcitrant / sphingo,1.2351,4245992.2,2.048,False,2073238.38,167864717.64
+NEG,35,future,control,Recalcitrant / sphingo,1.0908,4139326.84,2.065,False,2004516.63,183766712.8
+NEG,36,ambient,control,Recalcitrant / sphingo,1.0697,4652019.31,2.063,False,2254977.85,210813376.47
+NEG,40,future,control,Recalcitrant / sphingo,0.9826,3359484.46,2.032,False,1653289.59,168250430.51
+NEG,43,future,drought,Recalcitrant / sphingo,1.4893,4111160.88,2.028,False,2027199.64,136117567.55
+NEG,44,ambient,drought,Recalcitrant / sphingo,0.9388,3439796.77,2.063,False,1667376.04,177599374.89
+NEG,49,ambient,drought,Recalcitrant / sphingo,1.8173,4109143.97,2.082,False,1973652.24,108605131.91
+NEG,50,future,drought,Recalcitrant / sphingo,1.3454,489585.42,0.178,True,2750479.9,204439647.53
+NEG,52,future,control,Recalcitrant / sphingo,1.4057,6306696.88,2.033,False,3102162.75,220691068.58
+NEG,19,ambient,control,Stress & oxylipins,8.3128,22897714.89,2.054,False,11147865.09,134105030.6
+NEG,22,ambient,control,Stress & oxylipins,8.4812,24375229.6,1.965,False,12404697.0,146260648.74
+NEG,27,future,drought,Stress & oxylipins,9.0296,32894826.41,2.071,False,15883547.28,175904615.16
+NEG,28,ambient,drought,Stress & oxylipins,8.6228,29644084.83,2.048,False,14474650.8,167864717.64
+NEG,35,future,control,Stress & oxylipins,8.6658,32884691.21,2.065,False,15924789.93,183766712.8
+NEG,36,ambient,control,Stress & oxylipins,9.2311,40146630.69,2.063,False,19460315.41,210813376.47
+NEG,40,future,control,Stress & oxylipins,9.317,31853270.26,2.032,False,15675821.98,168250430.51
+NEG,43,future,drought,Stress & oxylipins,7.0089,19347682.41,2.028,False,9540277.32,136117567.55
+NEG,44,ambient,drought,Stress & oxylipins,9.5193,34877448.65,2.063,False,16906179.66,177599374.89
+NEG,49,ambient,drought,Stress & oxylipins,7.8338,17713503.72,2.082,False,8507926.86,108605131.91
+NEG,50,future,drought,Stress & oxylipins,3.6196,1317188.4,0.178,True,7399934.83,204439647.53
+NEG,52,future,control,Stress & oxylipins,8.4748,38023484.43,2.033,False,18703140.4,220691068.58
+NEG,19,ambient,control,Sulfated / sulfonolipids,0.7193,1981256.85,2.054,False,964584.64,134105030.6
+NEG,22,ambient,control,Sulfated / sulfonolipids,0.5363,1541265.82,1.965,False,784359.2,146260648.74
+NEG,27,future,drought,Sulfated / sulfonolipids,1.065,3879857.33,2.071,False,1873422.18,175904615.16
+NEG,28,ambient,drought,Sulfated / sulfonolipids,0.7301,2509917.74,2.048,False,1225545.77,167864717.64
+NEG,35,future,control,Sulfated / sulfonolipids,0.9129,3464149.26,2.065,False,1677554.12,183766712.8
+NEG,36,ambient,control,Sulfated / sulfonolipids,1.5501,6741691.03,2.063,False,3267906.46,210813376.47
+NEG,40,future,control,Sulfated / sulfonolipids,0.9379,3206610.88,2.032,False,1578056.53,168250430.51
+NEG,43,future,drought,Sulfated / sulfonolipids,0.6418,1771621.44,2.028,False,873580.59,136117567.55
+NEG,44,ambient,drought,Sulfated / sulfonolipids,0.77,2821080.55,2.063,False,1367465.12,177599374.89
+NEG,49,ambient,drought,Sulfated / sulfonolipids,0.7169,1621105.36,2.082,False,778628.89,108605131.91
+NEG,50,future,drought,Sulfated / sulfonolipids,0.1077,39199.1,0.178,True,220219.65,204439647.53
+NEG,52,future,control,Sulfated / sulfonolipids,0.8059,3615981.91,2.033,False,1778643.34,220691068.58
+NEG,19,ambient,control,Turnover & acyl,32.9631,90797390.73,2.054,False,44205156.15,134105030.6
+NEG,22,ambient,control,Turnover & acyl,33.1217,95192422.07,1.965,False,48443980.7,146260648.74
+NEG,27,future,drought,Turnover & acyl,34.0126,123907369.71,2.071,False,59829729.46,175904615.16
+NEG,28,ambient,drought,Turnover & acyl,33.7399,115993467.58,2.048,False,56637435.34,167864717.64
+NEG,35,future,control,Turnover & acyl,32.13,121926451.86,2.065,False,59044286.61,183766712.8
+NEG,36,ambient,control,Turnover & acyl,32.7329,142357921.79,2.063,False,69005294.13,210813376.47
+NEG,40,future,control,Turnover & acyl,31.1436,106475221.75,2.032,False,52399223.3,168250430.51
+NEG,43,future,drought,Turnover & acyl,33.2056,91662793.93,2.028,False,45198616.33,136117567.55
+NEG,44,ambient,drought,Turnover & acyl,34.2984,125665083.88,2.063,False,60913758.55,177599374.89
+NEG,49,ambient,drought,Turnover & acyl,33.6119,76001939.69,2.082,False,36504293.8,108605131.91
+NEG,50,future,drought,Turnover & acyl,39.4439,14353746.39,0.178,True,80639024.67,204439647.53
+NEG,52,future,control,Turnover & acyl,33.4753,150191888.3,2.033,False,73876974.08,220691068.58

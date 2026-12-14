@@ -1,0 +1,62 @@
+polarity,tier,subcategory,pool,n_features,pct_features,mean_soil_area_sum,pct_total_signal,pct_bio_signal
+POS,T0_Annotated,Annotated (Gold),Intact membrane,126,0.622,385749903.26,10.5711,14.5554
+POS,T0_Annotated,Annotated (Silver),Intact membrane,556,2.746,260123819.25,7.1285,9.8152
+POS,T0_Annotated,Annotated (Gold),Carbon storage (TG/CE/WE),149,0.736,180513602.09,4.9468,6.8113
+POS,T0_Annotated,Annotated (Silver),Carbon storage (TG/CE/WE),268,1.324,80868085.35,2.2161,3.0514
+POS,T0_Annotated,Annotated (Silver),Turnover & acyl,224,1.106,52754990.44,1.4457,1.9906
+POS,T0_Annotated,Annotated (Gold),Turnover & acyl,108,0.533,40235195.95,1.1026,1.5182
+POS,T0_Annotated,Annotated (Bronze),Turnover & acyl,197,0.973,23964125.66,0.6567,0.9042
+POS,T0_Annotated,Annotated (Silver),Other annotated,59,0.291,22335529.48,0.6121,0.8428
+POS,T0_Annotated,Annotated (Silver),Recalcitrant / sphingo,93,0.459,17390365.46,0.4766,0.6562
+POS,T0_Annotated,Annotated (Bronze),Intact membrane,107,0.528,16216059.5,0.4444,0.6119
+POS,T0_Annotated,Annotated (Gold),Recalcitrant / sphingo,51,0.252,13624450.81,0.3734,0.5141
+POS,T0_Annotated,Annotated (Bronze),Carbon storage (TG/CE/WE),79,0.39,5984988.79,0.164,0.2258
+POS,T0_Annotated,Annotated (Silver),P-sparing (OL/DGTS),3,0.015,2237208.53,0.0613,0.0844
+POS,T0_Annotated,Annotated (Bronze),Recalcitrant / sphingo,23,0.114,2083464.29,0.0571,0.0786
+POS,T0_Annotated,Annotated (Gold),P-sparing (OL/DGTS),2,0.01,379854.51,0.0104,0.0143
+POS,T1_Artifact_Redundant,Blank / background (soil/blank < 3x),Non-biological / redundant,4225,20.865,525796517.79,14.409,0.0
+POS,T1_Artifact_Redundant,PEG / surfactant / salt cluster,Non-biological / redundant,1604,7.921,224548385.99,6.1536,0.0
+POS,T1_Artifact_Redundant,Iso / adduct of annotated lipid,Non-biological / redundant,1132,5.59,198514036.18,5.4401,0.0
+POS,T1_Artifact_Redundant,Poor / unfragmented MS2,Non-biological / redundant,90,0.444,42947725.26,1.1769,0.0
+POS,T1_Artifact_Redundant,Plastic antioxidants (Irgafos/Irganox),Non-biological / redundant,39,0.193,7063010.71,0.1936,0.0
+POS,T2_HighConf_NewClass,PHB oligomers (86.04 Da ladder),Microbial PHB storage,374,1.847,433985215.22,11.893,16.3755
+POS,T2_HighConf_NewClass,Chlorophyll / pheophytin pigments,Turnover & acyl,24,0.119,24562604.81,0.6731,0.9268
+POS,T2_HighConf_NewClass,Ornithine lipids (OL / OH-OL),P-sparing (OL/DGTS),39,0.193,24342529.35,0.6671,0.9185
+POS,T2_HighConf_NewClass,Betaine lipids (DGTS / DGTA),P-sparing (OL/DGTS),49,0.242,7778190.95,0.2132,0.2935
+POS,T3_ClassLevel_DiagMS2,Unannotated PC / SM / LPC (184.073),Intact membrane,2068,10.213,207985748.46,5.6997,7.8479
+POS,T3_ClassLevel_DiagMS2,Hopanoids / triterpenoids (191.179),Recalcitrant / sphingo,468,2.311,54138531.91,1.4836,2.0428
+POS,T3_ClassLevel_DiagMS2,Sphingolipids (t18:0 fungal / d18:1),Recalcitrant / sphingo,235,1.161,47853606.03,1.3114,1.8057
+POS,T3_ClassLevel_DiagMS2,Neutral acylglycerols / FA+NH3 NL,Carbon storage (TG/CE/WE),339,1.674,39409710.76,1.08,1.487
+POS,T3_ClassLevel_DiagMS2,Candidate OL / aminolipids (115.087),P-sparing (OL/DGTS),112,0.553,14671454.97,0.4021,0.5536
+POS,T3_ClassLevel_DiagMS2,Phytosterols / ergosterol / CE,Carbon storage (TG/CE/WE),121,0.598,7511472.09,0.2058,0.2834
+POS,T3_ClassLevel_DiagMS2,Unannotated PE / PS (NL 141/185),Intact membrane,65,0.321,6998518.7,0.1918,0.2641
+POS,T3_ClassLevel_DiagMS2,Glycolipids (MGDG / DGDG NL),Intact membrane,44,0.217,5854377.34,0.1604,0.2209
+POS,T3_ClassLevel_DiagMS2,Acylcarnitines (85.028),Turnover & acyl,103,0.509,5240756.63,0.1436,0.1977
+POS,T3_ClassLevel_DiagMS2,Candidate betaine lipids (236.149),P-sparing (OL/DGTS),33,0.163,1503211.52,0.0412,0.0567
+POS,T3_ClassLevel_DiagMS2,Hexose-glycosides (NL 162/179),Glycosides & polar,18,0.089,817320.71,0.0224,0.0308
+POS,T4_Unresolved_DarkMatter,Aliphatic / lipid-like dark matter (md>=0.35),Aliphatic dark matter,5719,28.243,510794302.75,13.9979,19.2737
+POS,T4_Unresolved_DarkMatter,Polar / oxygenated / aromatic SOM (md<0.35),Polar / aromatic SOM,1303,6.435,152303757.76,4.1738,5.7468
+NEG,T0_Annotated,Annotated (Silver),Turnover & acyl,214,2.479,83697571.69,20.8186,26.5649
+NEG,T0_Annotated,Annotated (Gold),Intact membrane,238,2.758,40015522.06,9.9533,12.7006
+NEG,T0_Annotated,Annotated (Silver),Intact membrane,146,1.692,6195301.55,1.541,1.9663
+NEG,T0_Annotated,Annotated (Bronze),Intact membrane,148,1.715,4843233.3,1.2047,1.5372
+NEG,T0_Annotated,Annotated (Silver),Recalcitrant / sphingo,58,0.672,2337186.69,0.5813,0.7418
+NEG,T0_Annotated,Annotated (Gold),Turnover & acyl,40,0.463,1174294.01,0.2921,0.3727
+NEG,T0_Annotated,Annotated (Gold),Recalcitrant / sphingo,13,0.151,877937.72,0.2184,0.2787
+NEG,T0_Annotated,Annotated (Bronze),Recalcitrant / sphingo,33,0.382,651852.3,0.1621,0.2069
+NEG,T0_Annotated,Annotated (Bronze),Turnover & acyl,1,0.012,29104.65,0.0072,0.0092
+NEG,T1_Artifact_Redundant,PEG / surfactant / salt cluster,Non-biological / redundant,540,6.257,43085982.29,10.7171,0.0
+NEG,T1_Artifact_Redundant,Iso / adduct of annotated lipid,Non-biological / redundant,330,3.823,19356109.88,4.8146,0.0
+NEG,T1_Artifact_Redundant,Poor / unfragmented MS2,Non-biological / redundant,68,0.788,16736865.73,4.1631,0.0
+NEG,T1_Artifact_Redundant,Blank / background (soil/blank < 3x),Non-biological / redundant,768,8.898,7785117.01,1.9364,0.0
+NEG,T2_HighConf_NewClass,Oxylipins / OH-FAs / VLC-FAs,Stress & oxylipins,546,6.326,27164646.29,6.7568,8.6218
+NEG,T2_HighConf_NewClass,Sulfolipids (SQDG),Intact membrane,2,0.023,80981.5,0.0201,0.0257
+NEG,T3_ClassLevel_DiagMS2,Generic phospholipids (153/79/97),Intact membrane,973,11.273,26631791.25,6.6243,8.4527
+NEG,T3_ClassLevel_DiagMS2,Fatty-acyl containing ([RCOO]-),Turnover & acyl,941,10.903,19642837.79,4.8859,6.2345
+NEG,T3_ClassLevel_DiagMS2,Unannotated PE / PI / PG / PS,Intact membrane,222,2.572,9448684.42,2.3502,2.9989
+NEG,T3_ClassLevel_DiagMS2,Formate / PC-like adducts (NL 46/60),Intact membrane,127,1.471,5836662.95,1.4518,1.8525
+NEG,T3_ClassLevel_DiagMS2,Sulfated / sulfonolipids (97/80),Sulfated / sulfonolipids,125,1.448,2766144.77,0.688,0.878
+NEG,T3_ClassLevel_DiagMS2,Candidate OL / aminolipids (131.083),P-sparing (OL/DGTS),29,0.336,793706.14,0.1974,0.2519
+NEG,T3_ClassLevel_DiagMS2,Hexose-glycosides (NL 162/179),Glycosides & polar,3,0.035,104945.6,0.0261,0.0333
+NEG,T4_Unresolved_DarkMatter,Aliphatic / lipid-like dark matter (md>=0.35),Aliphatic dark matter,2240,25.953,52753662.85,13.1218,16.7436
+NEG,T4_Unresolved_DarkMatter,Polar / oxygenated / aromatic SOM (md<0.35),Polar / aromatic SOM,826,9.57,30021887.6,7.4675,9.5287

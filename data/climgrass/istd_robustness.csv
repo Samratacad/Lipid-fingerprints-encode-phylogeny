@@ -1,0 +1,13 @@
+regime,model,representation,estimator,sensitivity,n_soils,n_rows,group,control_mean_pct,drought_mean_pct,drought_effect_pp,drought_pct_change,drought_p,drought_q
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,all,12,2161,Bacteria,22.53,19.214,-3.317,-14.72,0.105,0.4
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,all,12,2161,Archaea,0.552,1.159,0.607,109.81,0.135,0.4
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,all,12,2161,Fungi,3.639,4.565,0.925,25.43,0.2,0.4
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,all,12,2161,Viridiplantae,19.081,23.736,4.656,24.4,0.38,0.522
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,all,12,2161,Consumers,0.717,0.699,-0.019,-2.61,0.92,0.92
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,all,12,2161,Unattributed,53.48,50.628,-2.852,-5.33,0.435,0.522
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,without_50,11,2161,Bacteria,22.53,17.911,-4.62,-20.5,0.02,0.12
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,without_50,11,2161,Archaea,0.552,1.022,0.469,84.94,0.21,0.252
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,without_50,11,2161,Fungi,3.639,4.96,1.321,36.28,0.095,0.1425
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,without_50,11,2161,Viridiplantae,19.081,27.244,8.163,42.78,0.06,0.1425
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,without_50,11,2161,Consumers,0.717,0.823,0.106,14.78,0.56,0.56
+vi_molar_mode_scaled,Universal-Block Sparse-KL,Universal-Block,Sparse-KL,without_50,11,2161,Unattributed,53.48,48.04,-5.44,-10.17,0.085,0.1425

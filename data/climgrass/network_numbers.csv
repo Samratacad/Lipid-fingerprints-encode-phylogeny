@@ -1,0 +1,34 @@
+item_id,key,value
+tg-family,all TG log2,0.2043
+tg-family,all TG p,0.22
+tg-family,C46-50 DB1-3 p,0.005
+tg-network,cos 0.7: largest component,313
+tg-network,TG 16:1x3 best atlas cosine,0.631
+tg-network,main chain 16:1 log2,0.8083
+tg-network,main chain 16:1 p,0.1
+tg-network,16:1 minor chain log2,0.246
+tg-network,16:1 minor chain p,0.535
+tg-network,no 16:1 log2,-0.3185
+tg-network,no 16:1 p,0.515
+cn-network,families,234
+cn-network,% of core signal in families,71.2
+cn-network,families with p < 0.05,29
+an-network,families (>= 2 nodes),2579
+an-network,phylum-specific families,539
+an-network,group-specific families,226
+an-network,shared families,1814
+ng-soil,attributions agree %,81.9
+ng-soil,baseline agree % (shuffled within class),8.6
+fl-links,soil families,234
+fl-links,linked soil families,72
+fl-links,linked soil families with decoy scores (chance),12
+fl-signal,linked families: % of soil signal,19.88
+fl-signal,unlinked families: % of soil signal,12.64
+fl-signal,compounds outside families: % of soil signal,13.14
+fl-signal,group-specific soil families: % of soil signal,9.18
+fl-signal,Bacteria: families led / specific,6 / 4
+fl-signal,Archaea: families led / specific,9 / 1
+fl-signal,Fungi: families led / specific,13 / 0
+fl-signal,Viridiplantae: families led / specific,13 / 1
+fl-signal,Animalia: families led / specific,18 / 1
+fl-signal,Protists: families led / specific,13 / 2

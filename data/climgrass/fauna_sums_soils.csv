@@ -1,0 +1,25 @@
+measure,soil,drought,future,pct
+pos Protists,1,False,False,0.7908758927502517
+pos Protists,2,False,False,0.6933484367861408
+pos Protists,3,False,False,0.7483737400436569
+pos Protists,4,True,False,0.7357747276246243
+pos Protists,5,True,False,0.5552551950147131
+pos Protists,6,True,False,0.4738155705303894
+pos Protists,7,False,True,0.9276063382952462
+pos Protists,8,False,True,0.8232785564504417
+pos Protists,9,False,True,0.6809393228166233
+pos Protists,10,True,True,0.6274249736198223
+pos Protists,11,True,True,0.4192459455540922
+pos Protists,12,True,True,0.6981279777927742
+neg Animalia,1,False,False,0.5029233984933877
+neg Animalia,2,False,False,0.5456518920322964
+neg Animalia,3,False,False,0.5663572640471625
+neg Animalia,4,True,False,0.5304758834770701
+neg Animalia,5,True,False,0.6018879480570885
+neg Animalia,6,True,False,0.482117207383899
+neg Animalia,7,False,True,0.5829372233179012
+neg Animalia,8,False,True,0.6048896915751868
+neg Animalia,9,False,True,0.572486885198572
+neg Animalia,10,True,True,0.4612436889964615
+neg Animalia,11,True,True,0.4593312093409316
+neg Animalia,12,True,True,0.2754417775485116

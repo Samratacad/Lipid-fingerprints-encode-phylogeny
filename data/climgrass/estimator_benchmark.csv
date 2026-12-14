@@ -1,0 +1,31 @@
+test,background,model,all accuracy %,Fungi accuracy %,lipid TV5,biomass TV5
+LOPO,0% background,Verified-Row least squares,69.8,93.5,,
+LOPO,0% background,Verified-Row Sparse-KL,61.3,87.1,,
+LOPO,0% background,Exact-Species least squares,76.4,90.3,,
+LOPO,0% background,Exact-Species Sparse-KL,66.0,96.8,,
+LOPO,0% background,Universal-Block least squares,78.3,90.3,,
+LOPO,0% background,Universal-Block Sparse-KL,74.5,87.1,,
+LOPO,50% spiky background,Verified-Row least squares,67.9,96.8,,
+LOPO,50% spiky background,Verified-Row Sparse-KL,60.4,87.1,,
+LOPO,50% spiky background,Exact-Species least squares,68.9,87.1,,
+LOPO,50% spiky background,Exact-Species Sparse-KL,60.4,96.8,,
+LOPO,50% spiky background,Universal-Block least squares,65.1,80.6,,
+LOPO,50% spiky background,Universal-Block Sparse-KL,65.1,80.6,,
+Mixtures,0% background,Verified-Row least squares,,,0.072,0.305
+Mixtures,80% flat-shuffled background,Verified-Row least squares,,,0.299,0.397
+Mixtures,80% spiky-structured background,Verified-Row least squares,,,0.281,0.445
+Mixtures,0% background,Verified-Row Sparse-KL,,,0.141,0.351
+Mixtures,80% flat-shuffled background,Verified-Row Sparse-KL,,,0.277,0.401
+Mixtures,80% spiky-structured background,Verified-Row Sparse-KL,,,0.158,0.358
+Mixtures,0% background,Exact-Species least squares,,,0.063,0.296
+Mixtures,80% flat-shuffled background,Exact-Species least squares,,,0.291,0.433
+Mixtures,80% spiky-structured background,Exact-Species least squares,,,0.375,0.5
+Mixtures,0% background,Exact-Species Sparse-KL,,,0.075,0.336
+Mixtures,80% flat-shuffled background,Exact-Species Sparse-KL,,,0.4,0.506
+Mixtures,80% spiky-structured background,Exact-Species Sparse-KL,,,0.126,0.372
+Mixtures,0% background,Universal-Block least squares,,,0.053,0.283
+Mixtures,80% flat-shuffled background,Universal-Block least squares,,,0.359,0.474
+Mixtures,80% spiky-structured background,Universal-Block least squares,,,0.393,0.479
+Mixtures,0% background,Universal-Block Sparse-KL,,,0.044,0.275
+Mixtures,80% flat-shuffled background,Universal-Block Sparse-KL,,,0.428,0.502
+Mixtures,80% spiky-structured background,Universal-Block Sparse-KL,,,0.126,0.348

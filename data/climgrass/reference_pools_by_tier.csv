@@ -1,0 +1,77 @@
+polarity,pool,tier,n_features,pct_of_bio
+POS,Aliphatic dark matter,T0_Annotated,0,0.0
+POS,Aliphatic dark matter,T2_HighConf_NewClass,0,0.0
+POS,Aliphatic dark matter,T3_ClassLevel_DiagMS2,0,0.0
+POS,Aliphatic dark matter,T4_Unresolved_DarkMatter,5719,19.2737
+POS,Carbon storage (TG/CE/WE),T0_Annotated,496,10.0885
+POS,Carbon storage (TG/CE/WE),T2_HighConf_NewClass,0,0.0
+POS,Carbon storage (TG/CE/WE),T3_ClassLevel_DiagMS2,460,1.7705
+POS,Carbon storage (TG/CE/WE),T4_Unresolved_DarkMatter,0,0.0
+POS,Glycosides & polar,T0_Annotated,0,0.0
+POS,Glycosides & polar,T2_HighConf_NewClass,0,0.0
+POS,Glycosides & polar,T3_ClassLevel_DiagMS2,18,0.0308
+POS,Glycosides & polar,T4_Unresolved_DarkMatter,0,0.0
+POS,Intact membrane,T0_Annotated,789,24.9825
+POS,Intact membrane,T2_HighConf_NewClass,0,0.0
+POS,Intact membrane,T3_ClassLevel_DiagMS2,2177,8.3329
+POS,Intact membrane,T4_Unresolved_DarkMatter,0,0.0
+POS,Microbial PHB storage,T0_Annotated,0,0.0
+POS,Microbial PHB storage,T2_HighConf_NewClass,374,16.3755
+POS,Microbial PHB storage,T3_ClassLevel_DiagMS2,0,0.0
+POS,Microbial PHB storage,T4_Unresolved_DarkMatter,0,0.0
+POS,Other annotated,T0_Annotated,59,0.8428
+POS,Other annotated,T2_HighConf_NewClass,0,0.0
+POS,Other annotated,T3_ClassLevel_DiagMS2,0,0.0
+POS,Other annotated,T4_Unresolved_DarkMatter,0,0.0
+POS,P-sparing (OL/DGTS),T0_Annotated,5,0.0987
+POS,P-sparing (OL/DGTS),T2_HighConf_NewClass,88,1.212
+POS,P-sparing (OL/DGTS),T3_ClassLevel_DiagMS2,145,0.6103
+POS,P-sparing (OL/DGTS),T4_Unresolved_DarkMatter,0,0.0
+POS,Polar / aromatic SOM,T0_Annotated,0,0.0
+POS,Polar / aromatic SOM,T2_HighConf_NewClass,0,0.0
+POS,Polar / aromatic SOM,T3_ClassLevel_DiagMS2,0,0.0
+POS,Polar / aromatic SOM,T4_Unresolved_DarkMatter,1303,5.7468
+POS,Recalcitrant / sphingo,T0_Annotated,167,1.2489
+POS,Recalcitrant / sphingo,T2_HighConf_NewClass,0,0.0
+POS,Recalcitrant / sphingo,T3_ClassLevel_DiagMS2,703,3.8485
+POS,Recalcitrant / sphingo,T4_Unresolved_DarkMatter,0,0.0
+POS,Turnover & acyl,T0_Annotated,529,4.413
+POS,Turnover & acyl,T2_HighConf_NewClass,24,0.9268
+POS,Turnover & acyl,T3_ClassLevel_DiagMS2,103,0.1977
+POS,Turnover & acyl,T4_Unresolved_DarkMatter,0,0.0
+NEG,Aliphatic dark matter,T0_Annotated,0,0.0
+NEG,Aliphatic dark matter,T2_HighConf_NewClass,0,0.0
+NEG,Aliphatic dark matter,T3_ClassLevel_DiagMS2,0,0.0
+NEG,Aliphatic dark matter,T4_Unresolved_DarkMatter,2240,16.7436
+NEG,Glycosides & polar,T0_Annotated,0,0.0
+NEG,Glycosides & polar,T2_HighConf_NewClass,0,0.0
+NEG,Glycosides & polar,T3_ClassLevel_DiagMS2,3,0.0333
+NEG,Glycosides & polar,T4_Unresolved_DarkMatter,0,0.0
+NEG,Intact membrane,T0_Annotated,532,16.2041
+NEG,Intact membrane,T2_HighConf_NewClass,2,0.0257
+NEG,Intact membrane,T3_ClassLevel_DiagMS2,1322,13.3042
+NEG,Intact membrane,T4_Unresolved_DarkMatter,0,0.0
+NEG,P-sparing (OL/DGTS),T0_Annotated,0,0.0
+NEG,P-sparing (OL/DGTS),T2_HighConf_NewClass,0,0.0
+NEG,P-sparing (OL/DGTS),T3_ClassLevel_DiagMS2,29,0.2519
+NEG,P-sparing (OL/DGTS),T4_Unresolved_DarkMatter,0,0.0
+NEG,Polar / aromatic SOM,T0_Annotated,0,0.0
+NEG,Polar / aromatic SOM,T2_HighConf_NewClass,0,0.0
+NEG,Polar / aromatic SOM,T3_ClassLevel_DiagMS2,0,0.0
+NEG,Polar / aromatic SOM,T4_Unresolved_DarkMatter,826,9.5287
+NEG,Recalcitrant / sphingo,T0_Annotated,104,1.2273
+NEG,Recalcitrant / sphingo,T2_HighConf_NewClass,0,0.0
+NEG,Recalcitrant / sphingo,T3_ClassLevel_DiagMS2,0,0.0
+NEG,Recalcitrant / sphingo,T4_Unresolved_DarkMatter,0,0.0
+NEG,Stress & oxylipins,T0_Annotated,0,0.0
+NEG,Stress & oxylipins,T2_HighConf_NewClass,546,8.6218
+NEG,Stress & oxylipins,T3_ClassLevel_DiagMS2,0,0.0
+NEG,Stress & oxylipins,T4_Unresolved_DarkMatter,0,0.0
+NEG,Sulfated / sulfonolipids,T0_Annotated,0,0.0
+NEG,Sulfated / sulfonolipids,T2_HighConf_NewClass,0,0.0
+NEG,Sulfated / sulfonolipids,T3_ClassLevel_DiagMS2,125,0.878
+NEG,Sulfated / sulfonolipids,T4_Unresolved_DarkMatter,0,0.0
+NEG,Turnover & acyl,T0_Annotated,255,26.9469
+NEG,Turnover & acyl,T2_HighConf_NewClass,0,0.0
+NEG,Turnover & acyl,T3_ClassLevel_DiagMS2,941,6.2345
+NEG,Turnover & acyl,T4_Unresolved_DarkMatter,0,0.0
